@@ -13,7 +13,9 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from tradedesk import demo, earnings_page, flows_page, journal_page, news_page, screener_page, tax_page, terminal, theme, trade_page
+from tradedesk import (demo, earnings_page, flows_page, journal_page, news_page, outlook_page, screener_page, tax_page,
+                       terminal, theme, trade_page)
+from tradedesk.market import now_ist
 from tradedesk.charges import PRODUCTS, RATES, RATES_CHECKED_ON, round_trip, mtf_interest
 from tradedesk.portfolio import build_table, closed_today, review
 from tradedesk.upstox import (Upstox, UpstoxError, exchange_code, financial_year, is_auth_failure, login_problem,
@@ -148,7 +150,7 @@ with st.sidebar:
 @st.cache_data(ttl=60, show_spinner="Loading your account…")
 def load_account(tok: str) -> dict:
     u = Upstox(tok)
-    out = {"errors": []}
+    out = {"errors": [], "fetched": now_ist()}
     for name, fn in [("holdings", u.holdings), ("mtf", u.mtf_positions), ("positions", u.positions),
                      ("funds", u.funds)]:
         try:
@@ -160,11 +162,22 @@ def load_account(tok: str) -> dict:
 
 
 @st.cache_data(ttl=1800, show_spinner=False)
-def load_closes(tok: str, key: str) -> list[float]:
+def load_candles(tok: str, key: str) -> list[list]:
+    """Daily candles, oldest first: [time, open, high, low, close, volume, ...]."""
     try:
-        return [c[4] for c in Upstox(tok).daily_candles(key)]
+        return Upstox(tok).daily_candles(key)
     except UpstoxError:
         return []
+
+
+def load_closes(tok: str, key: str) -> list[float]:
+    return [c[4] for c in load_candles(tok, key)]
+
+
+def refresh_data() -> None:
+    """Drop cached account data and prices so the next run asks Upstox (and Yahoo) again."""
+    for fn in (load_account, load_candles, terminal.live_quotes, terminal.yahoo_history):
+        fn.clear()
 
 
 @st.cache_data(ttl=3600, show_spinner="Fetching charges from Upstox…")
@@ -199,9 +212,16 @@ ideas = load_ideas()
 
 def page_title(title: str, subtitle: str = "") -> None:
     """Large page title, with a quiet note when the page shows sample data."""
-    st.title(title)
+    head, btn = st.columns([5, 1], vertical_alignment="bottom")
+    head.title(title)
+    if btn.button("Refresh", icon=":material/refresh:", key=f"refresh_{title}", use_container_width=True,
+                  help="Pull your holdings and the latest prices again"):
+        refresh_data()
+        st.rerun()
     note = "Sample data. Log in with Upstox (in the side menu) to see your account." if demo_mode else ""
-    line = " · ".join(x for x in (subtitle, note) if x)
+    fetched = acct.get("fetched")
+    asof = f"Prices as of {fetched:%I:%M %p} IST" if fetched else ""
+    line = " · ".join(x for x in (subtitle, asof, note) if x)
     if line:
         st.caption(line)
     st.markdown("<div class='td-phone-only'>Tap <b>»</b> at the top left for all pages and to log in.</div>",
@@ -255,6 +275,7 @@ def page_portfolio() -> None:
             use_container_width=True, hide_index=True,
             column_config={"Stock": st.column_config.TextColumn(pinned=True)})
         st.caption("Tap a column name to sort. Swipe sideways on a phone to see more columns.")
+        outlook_page.recovery_summary(table)
         st.subheader("Profit and loss by stock")
         d = table.sort_values("pnl")
         fig = px.bar(d, x="pnl", y="symbol", orientation="h",
@@ -454,6 +475,9 @@ P = st.Page
 nav = st.navigation({
     "": [
         P(page_portfolio, title="Portfolio", icon=":material/account_balance_wallet:", default=True),
+        P(page("Outlook", "How much each stock needs to rise to break even, and its likely range in the next few days",
+               outlook_page.render, table, lambda key: load_candles(token, key) if token else [], demo_mode),
+          title="Outlook", icon=":material/insights:", url_path="outlook"),
         P(page_sell, title="Sell check", icon=":material/fact_check:", url_path="sell-check"),
         P(page("Trade", "Orders go to Upstox only after you review and confirm them.", trade_page.render, token,
                table, secret, acct.get("funds")), title="Trade", icon=":material/currency_rupee:", url_path="trade"),
