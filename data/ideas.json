@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "market_summary": "Markets gave back part of Monday's rally on Tue 1 Dec: the Nifty fell 0.98% to 25,893.25 and the Sensex 0.63% (538 points) to 84,483.08, dragged by autos (-1.96%) after November sales from Bajaj Auto, Maruti, M&M, TVS and Ashok Leyland missed estimates, plus realty (-1.67%) and PSU banks (-1.26%); smallcaps still rose 0.79%. FIIs bought a provisional ₹604 cr and DIIs sold ₹119 cr; India VIX eased to about 15.8, the rupee slipped to about 92.5/$ and Brent firmed to roughly $90-93. No notable results today (Q2 season is over); the RBI policy meeting runs 2-4 Dec, with SBI Research and other economists expecting a hike of up to 50 bp on Fri 4 Dec, so expect caution in rate-sensitive stocks.",
+  "date": "2026-12-03",
+  "market_summary": "Markets fell for a third day on Wed 2 Dec: the Nifty lost 0.86% to 25,670 and the Sensex 1.01% (852 points) to 83,630.69, led by IT (-2.24%, TCS -3.87%), FMCG (-1.45%) and realty (-1.01%), while auto, pharma and media were barely positive. Both FIIs (provisional +₹1,288 cr) and DIIs (+₹2,268 cr) bought; India VIX rose 2.1% to 16.10, the rupee weakened to about 93.1/$ and Brent rose to about $96 on Strait of Hormuz tensions. No notable results today (a bank union strike is called for 3 Dec); the RBI decides on Fri 4 Dec with markets pricing a 25-50 bp hike, so stay cautious and size positions small.",
   "buy_ideas": [
     {
       "symbol": "APOLLOHOSP",
@@ -9,7 +9,7 @@
       "target": 10500,
       "target_source": "Macquarie (double upgrade to Outperform, ₹10,500), via INDmoney 20 Nov; Morgan Stanley raised its target to ₹10,705 from ₹10,158 on 30 Nov",
       "thesis": "Q2 FY27 revenue rose 23% to ₹7,615 cr, EBITDA 29% to ₹1,191 cr and profit 32% to ₹630 cr; margin widened to 15.6% from 14.9%. Inpatient volumes +14%, occupancy up to 73%, pharmacy (HealthCo) EBITDA +75%. Stock jumped 5.3% to an all-time high of about ₹9,200 on 20 Nov; It closed at ₹9,094 on 30 Nov; Macquarie's ₹10,500 target is about 15% higher, Morgan Stanley raised its target to ₹10,705 on 30 Nov, and Motilal had ₹10,400.",
-      "risks": "Bought after a 5% one-day jump to a record high, so wait for a dip rather than chasing. Hospital stocks sold off earlier this month on fears of drug-price regulation (Supreme Court query on pharmacy markups); that risk has not gone away. Prices move daily (Nifty -0.98% on 1 Dec after +2.12% on 30 Nov), so check the live quote. It slipped 0.37% on 30 Nov while the Nifty rose 2.1%, and Morgan Stanley's raise came with a trim to FY28 earnings estimates (per the headline). No fresh Apollo news on 1 Dec.",
+      "risks": "Bought after a 5% one-day jump to a record high, so wait for a dip rather than chasing. Hospital stocks sold off earlier this month on fears of drug-price regulation (Supreme Court query on pharmacy markups); that risk has not gone away. Prices move daily (Nifty -0.86% on 2 Dec, a third straight fall, with the RBI decision due 4 Dec), so check the live quote. It slipped 0.37% on 30 Nov while the Nifty rose 2.1%, and Morgan Stanley's raise came with a trim to FY28 earnings estimates (per the headline). No fresh Apollo news on 1-2 Dec; peer Max Healthcare rose 0.5% on 2 Dec.",
       "sources": [
         "https://www.indmoney.com/blog/stocks/why-apollo-hospitals-share-is-rising",
         "https://www.5paisa.com/blog/post-market-update-sensex-jumps-900-nifty-tops-25800-november-20-2026",
@@ -17,7 +17,8 @@
         "https://www.5paisa.com/blog/sensex-nifty-market-close-25-nov-2026",
         "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html",
         "https://hdfcsky.com/news/sensex-rallies-1682-pts-nifty-closes-at-26150-as-global-tech-rebound-foreign-inflows-banks-lead-charge",
-        "https://businessupturn.com/finance/stock-market/brokerages/stocks-to-watch-on-brokerages-november-30-2026-tata-steel-siemens-energy-bpcl-hero-lt/"
+        "https://businessupturn.com/finance/stock-market/brokerages/stocks-to-watch-on-brokerages-november-30-2026-tata-steel-siemens-energy-bpcl-hero-lt/",
+        "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"
       ]
     },
     {
@@ -26,22 +27,23 @@
       "approx_price": 3990,
       "target": 4450,
       "target_source": "HDFC Securities (upgraded to Buy from Add, target raised from ₹4,180), 26 Nov; ICICI Securities Buy ₹4,210, Motilal Oswal Buy ₹4,000",
-      "thesis": "Q2 FY27 net profit rose about 45% to ₹809 cr (H1 profit +53%, H1 revenue +49%). HDFC Securities upgraded on 26 Nov citing options market-share gains (premium share 33.5% and notional 48.7% in October vs 32% and 46.8% in Q2), October premium turnover up 53% month on month, and a lower settlement-fund requirement; it raised EPS estimates and values BSE at about 44x FY27 earnings. Stock rose 5.7% to ₹3,990.40, a four-month high; the ₹4,450 target is about 11.5% higher.",
-      "risks": "Bought after a 5.7% one-day jump, so wait for a dip rather than chasing. Upside to target is now only about 11%, and Motilal (₹4,000) and JPMorgan (₹3,960) targets are near the current price. Earnings depend on options volumes, which SEBI rules can cut quickly. The Q2 profit figures come from a broker blog, not the filing itself. BSE was among early gainers on 30 Nov, but no closing price was found, so check the live quote.",
+      "thesis": "Q2 FY27 net profit rose about 45% to ₹809 cr (H1 profit +53%, H1 revenue +49%). HDFC Securities upgraded on 26 Nov citing options market-share gains (premium share 33.5% and notional 48.7% in October vs 32% and 46.8% in Q2), October premium turnover up 53% month on month, and a lower settlement-fund requirement; it raised EPS estimates and values BSE at about 44x FY27 earnings. Stock rose 5.7% to ₹3,990.40, a four-month high; the ₹4,450 target is about 11.5% higher. On 3 Dec BSE was in the news for regulatory approval to launch futures and options on the MSCI BSE India index, a new product line.",
+      "risks": "Bought after a 5.7% one-day jump, so wait for a dip rather than chasing. Upside to target is now only about 11%, and Motilal (₹4,000) and JPMorgan (₹3,960) targets are near the current price. Earnings depend on options volumes, which SEBI rules can cut quickly. The Q2 profit figures come from a broker blog, not the filing itself. No closing price found since 26 Nov, so check the live quote; the new MSCI index contracts will take time to build volume.",
       "sources": [
         "https://www.business-standard.com/markets/news/bse-shares-gain-3-hit-4-month-high-on-hdfc-securities-upgrade-to-buy-126112600196_1.html",
         "https://univest.in/blogs/bse-share-price-hdfc-securities-upgrade-buy-target-4450-valuation-levels-26-november-2026",
-        "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-sensex-extend-gains-for-second-session-it-index-surges-366-realty-gains-327-60652"
+        "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-sensex-extend-gains-for-second-session-it-index-surges-366-realty-gains-327-60652",
+        "https://thereader.ai/news/market/stocks-in-news-jio-platforms-bse-paytm-ntpc-meesho-and-lenskart-6b10c0bd2e68be6d3c661184"
       ]
     },
     {
       "symbol": "EICHERMOT",
       "name": "Eicher Motors",
-      "approx_price": 8056,
+      "approx_price": 8076,
       "target": 9100,
       "target_source": "Emkay (Buy), via Trendlyne 17 Nov",
-      "thesis": "Q2 FY27 revenue rose 20% and profit about 15%. Stock closed ₹8,056 (+4.6%) on 19 Nov as autos rallied 4.4% on cheaper copper and aluminium, which eases the margin worry. Emkay's ₹9,100 target is about 13% above the close. November Royal Enfield sales rose 10% to 1,10,769 units (domestic +13% to 1,01,926), while several other automakers missed estimates on 1 Dec; April-November volumes are up 17%.",
-      "risks": "EBITDA margin fell 80 bps to 23.7%, and the stock has already jumped in one day; Motilal Oswal is only Neutral at ₹7,420. Metal prices can bounce back. No fresh price found for 20 Nov; ₹8,056 is the 19 Nov close (autos rose about 0.5% on Friday). Prices move daily (Nifty -0.98% on 1 Dec after +2.12% on 30 Nov), so check the live quote. Exports fell 14% in November. The auto index fell 1.96% on 1 Dec on peers' sales misses, and no 1 Dec Eicher close was found. An RBI rate hike on 4 Dec could weigh on vehicle demand.",
+      "thesis": "Q2 FY27 revenue rose 20% and profit about 15%. Stock jumped 4.6% to ₹8,056 on 19 Nov as autos rallied 4.4% on cheaper copper and aluminium, which eases the margin worry, and closed ₹8,076 (+0.07%) on 2 Dec. Emkay's ₹9,100 target is about 13% above the 2 Dec close. November Royal Enfield sales rose 10% to 1,10,769 units (domestic +13% to 1,01,926), while several other automakers missed estimates on 1 Dec; April-November volumes are up 17%.",
+      "risks": "EBITDA margin fell 80 bps to 23.7%, and the stock has already jumped in one day; Motilal Oswal is only Neutral at ₹7,420. Metal prices can bounce back. Prices move daily (Nifty -0.86% on 2 Dec, a third straight fall, with the RBI decision due 4 Dec), so check the live quote. Exports fell 14% in November. The auto index fell 1.96% on 1 Dec on peers' sales misses, and was flat (+0.08%) on 2 Dec. An RBI rate hike on 4 Dec could weigh on vehicle demand.",
       "sources": [
         "https://trendlyne.com/posts/5957106/five-stocks-to-buy-from-analysts-this-week-november-17-2026",
         "https://www.marketcalls.in/futures-and-options/post-market-report-19-november-2026.html",
@@ -49,7 +51,8 @@
         "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html",
         "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
         "https://businessupturn.com/business/royal-enfield-november-2026-sales-rise-10-to-1-10-lakh-units-domestic-sales-grow-13/",
-        "https://www.marketcalls.in/futures-and-options/post-market-report-1-december-2026.html"
+        "https://www.marketcalls.in/futures-and-options/post-market-report-1-december-2026.html",
+        "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"
       ]
     },
     {
@@ -59,14 +62,15 @@
       "target": 2550,
       "target_source": "ICICI Direct (Buy), via Trendlyne 17 Nov",
       "thesis": "Q2 FY27 revenue up about 33% to ₹2,206 cr, led by CDMO up about 86%; EBITDA ₹750 cr at a 34% margin (up 962 bps) and profit ₹437 cr. Still the cleanest earnings beat on the list; pharma rose 0.6% on 19 Nov.",
-      "risks": "Upside to target only about 9%. CDMO orders are lumpy. No fresh price found; ₹2,338 is the broker's reference price, so check the live quote. Prices move daily (Nifty -0.98% on 1 Dec after +2.12% on 30 Nov), so check the live quote. Pharma rose about 2.6% on 30 Nov, then fell 0.37% on 1 Dec (Sun Pharma -2.87%).",
+      "risks": "Upside to target only about 9%. CDMO orders are lumpy. No fresh price found; ₹2,338 is the broker's reference price, so check the live quote. Prices move daily (Nifty -0.86% on 2 Dec, a third straight fall, with the RBI decision due 4 Dec), so check the live quote. Pharma rose about 2.6% on 30 Nov, then fell 0.37% on 1 Dec (Sun Pharma -2.87%). Pharma was flat (+0.05%) on 2 Dec while the Nifty fell.",
       "sources": [
         "https://trendlyne.com/research-reports/all/",
         "https://www.marketcalls.in/futures-and-options/post-market-report-19-november-2026.html",
         "https://www.5paisa.com/blog/sensex-nifty-market-close-25-nov-2026",
         "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html",
         "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html",
-        "https://www.marketcalls.in/futures-and-options/post-market-report-1-december-2026.html"
+        "https://www.marketcalls.in/futures-and-options/post-market-report-1-december-2026.html",
+        "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"
       ]
     },
     {
@@ -76,7 +80,7 @@
       "target": 37909,
       "target_source": "IDBI Capital (Buy), via Trendlyne 17 Nov",
       "thesis": "Q2 FY27 revenue up 64% and profit up 21%; new orders up 86%, taking the order book to ₹33,300 cr. IDBI sees revenue up 57% in FY27 and margins rising to 16.7% by FY28; target about 25% above the reference price.",
-      "risks": "Price is implied from the 17 Nov note (no fresh quote found), so check it. Very expensive stock, and profit grew much slower than revenue. Prices move daily (Nifty -0.98% on 1 Dec after +2.12% on 30 Nov), so check the live quote. Defence and capital goods were strong on 30 Nov; Siemens Energy India got a JP Morgan upgrade to Overweight, a positive read for the sector.",
+      "risks": "Price is implied from the 17 Nov note (no fresh quote found), so check it. Very expensive stock, and profit grew much slower than revenue. Prices move daily (Nifty -0.86% on 2 Dec, a third straight fall, with the RBI decision due 4 Dec), so check the live quote. Defence and capital goods were strong on 30 Nov; Siemens Energy India got a JP Morgan upgrade to Overweight, a positive read for the sector.",
       "sources": [
         "https://trendlyne.com/posts/5957106/five-stocks-to-buy-from-analysts-this-week-november-17-2026",
         "https://businessupturn.com/finance/stock-market/brokerages/stocks-to-watch-on-brokerages-november-30-2026-tata-steel-siemens-energy-bpcl-hero-lt/"
@@ -89,7 +93,7 @@
       "target": 8275,
       "target_source": "ICICI Direct (Buy) ₹8,275; Motilal Oswal (Buy, upgraded) ₹8,200",
       "thesis": "September-quarter revenue up 12% and profit up 8%, with a record order book up 36% to about ₹12,900 cr. Two brokers say Buy, targets about 18-20% above the price.",
-      "risks": "Margin fell 70 bps and profit growth was modest; valued at about 60 times 2028 earnings. No fresh price found; ₹6,923 is from the earlier broker notes. Prices move daily (Nifty -0.98% on 1 Dec after +2.12% on 30 Nov), so check the live quote.",
+      "risks": "Margin fell 70 bps and profit growth was modest; valued at about 60 times 2028 earnings. No fresh price found; ₹6,923 is from the earlier broker notes. Prices move daily (Nifty -0.86% on 2 Dec, a third straight fall, with the RBI decision due 4 Dec), so check the live quote.",
       "sources": [
         "https://trendlyne.com/posts/5957106/five-stocks-to-buy-from-analysts-this-week-november-17-2026",
         "https://trendlyne.com/research-reports/all/"
@@ -113,11 +117,7 @@
   "avoid": [
     {
       "symbol": "APLAPOLLO",
-      "reason": "Down about 29% from its pre-deal close to Wednesday's low after agreeing to buy Tata Steel's tubes and colour-coated businesses for about ₹28,000 cr, debt-funded, with Tata Steel then taking control via a promoter stake buy and open offer (about ₹32,267 cr). Debt rises sharply; group stocks SG Finserve and SG Mart also crashed. Deal news, not earnings; let the price settle. On 27 Nov it rose about 4% after the SEBI chairman said the regulator is examining the deal to protect minority shareholders, and SEBI moved Tata Steel's open-offer deadline to 8 Dec from 1 Dec. Regulatory uncertainty is now higher, not lower. HSBC's 30 Nov downgrade of Tata Steel (target ₹185, deal 'earnings dilutive') adds to the doubts. On 1 Dec, reports said the Tata Steel deal is to be reworked after the backlash, possibly with staggered payments; terms are now unclear, so stay out until revised terms are filed."
-    },
-    {
-      "symbol": "TATASTEEL",
-      "reason": "HSBC downgraded it to Hold from Buy on 30 Nov and cut its target to ₹185 from ₹260, calling the APL Apollo acquisition earnings dilutive. The stock fell about 10.5% in two sessions on the deal's valuation and debt funding (consolidated gross debt already ₹1.02 trn), and SEBI is examining the deal, with Tata Steel's open-offer deadline moved to 8 Dec. Not an earnings move; wait for clarity. On 1 Dec Tata Sons cleared a capital infusion of about ₹19,000 cr for group firms including Tata Steel, and the APL Apollo deal is to be reworked; wait for the new terms."
+      "reason": "Deal news, not earnings. On 2 Dec Tata Steel scrapped the ₹28,000 cr sale of its tubes and colour-coated businesses to APL Apollo, but kept the open offer for up to 26% at ₹2,301.40 a share and will buy another 6.57% from promoters at ₹2,100. The stock opened 5.5% higher at ₹1,675 (from ₹1,587.40) and rose over 6%. The gap to the offer price looks large, but only part of any holding is likely to be accepted, SEBI is still examining the deal and the open-offer deadline is 8 Dec; treat it as a special situation, not an earnings buy."
     },
     {
       "symbol": "INDUSINDBK",
@@ -186,12 +186,12 @@
   ],
   "watch_today": [],
   "portfolio_notes": {
-    "EICHERMOT": "In buy ideas. November Royal Enfield sales +10% to 1,10,769 (domestic +13%, exports -14%), better than peers who missed. Autos fell 1.96% on 1 Dec; Emkay ₹9,100 Buy stands. Hold; add only on dips.",
-    "SBIN": "PSU banks fell 1.26% on 1 Dec after a 2.7% jump the day before. SBI Research expects the RBI to hike by up to 50 bp on 4 Dec; CLSA ₹1,325 target stands. Wait for the policy before adding.",
+    "EICHERMOT": "In buy ideas. Closed ₹8,076 (+0.07%) on 2 Dec as autos held flat in a falling market. Emkay ₹9,100 Buy stands. Hold; add only on dips.",
+    "SBIN": "PSU banks fell 0.43% on 2 Dec. Markets price a 25-50 bp RBI hike on 4 Dec, and a bank union strike is called for 3 Dec; CLSA ₹1,325 target stands. Wait for the policy before adding.",
     "APOLLOHOSP": "In buy ideas. Closed ₹9,094 (-0.37%) on 30 Nov, lagging the rally. Morgan Stanley raised its target to ₹10,705 from ₹10,158; Macquarie ₹10,500 Outperform stands. Still better bought on a dip.",
-    "ITC": "FMCG flat on 1 Dec. Anand Rathi's ₹325 Buy stands, but Q2 profit fell 18%, so it is not an earnings buy.",
+    "ITC": "FMCG fell 1.45% on 2 Dec. Anand Rathi's ₹325 Buy stands, but Q2 profit fell 18%, so it is not an earnings buy.",
     "KALYANKJIL": "Q2 was strong (revenue +31%, profit +64%, about ₹73 cr of that a one-off land gain); UBS ₹950 and Jefferies ₹900 say Buy. Consumer durables fell about 1.4% on 26 Nov while MCX gold rose 1%; small positions only.",
-    "HINDALCO": "Metals fell 0.63% on 1 Dec. HSBC's ₹1,350 Buy (30 Nov) stands. Hold.",
+    "HINDALCO": "Rose 0.84% to ₹917.95 on 2 Dec, a top Nifty gainer while metals slipped 0.18%. HSBC's ₹1,350 Buy (30 Nov) stands. Hold.",
     "NATCOPHARM": "No fresh news; ICICI Direct's ₹1,000 Buy still stands. Profit is still well below last year, so only small positions.",
     "KPRMILL": "No fresh news or price; ICICI Direct's ₹1,400 target still stands.",
     "WEWORK": "No fresh news or price; ICICI Securities' ₹933 target still stands.",
@@ -202,12 +202,12 @@
     "MUTHOOTMF": "No new news; Q2 (profit more than tripled to ₹111 cr) still the latest.",
     "CUMMINSIND": "Still on avoid after the Q2 miss (profit -18.5%); IDBI's ₹5,271 Buy implies a price near ₹4,050.",
     "POLICYBZR": "Jumped 7.6% to about ₹1,100 on 23 Nov; still on avoid after the co-founder exit news.",
-    "TATASTEEL": "On avoid: Tata Sons cleared about ₹19,000 cr of capital for group firms including Tata Steel (1 Dec), and the APL Apollo deal is to be reworked, possibly with staggered payments. HSBC Hold ₹185 stands; open-offer deadline 8 Dec.",
+    "TATASTEEL": "Taken off avoid: on 2 Dec it scrapped the ₹28,000 cr APL Apollo asset sale (the part HSBC called earnings dilutive) but kept the 26% open offer at ₹2,301.40 and a 6.57% promoter purchase, so less debt risk. HSBC Hold ₹185 still stands; not an earnings buy, so wait.",
     "PTCIL": "In buy ideas: Q2 revenue +73%, profit +84%; ICICI Securities ₹29,000. Smallcaps rose 0.79% on 1 Dec while the Nifty fell.",
-    "BSE": "In buy ideas: HDFC Securities Buy ₹4,450 (26 Nov). Among early gainers on 30 Nov; no closing price found.",
-    "APLAPOLLO": "On avoid: the Tata Steel deal is to be reworked after the backlash (1 Dec reports). SEBI review ongoing; wait for revised terms.",
-    "LAURUSLABS": "In buy ideas. Pharma fell 0.37% on 1 Dec (Sun Pharma -2.87%); no company news. ICICI Direct ₹2,550 Buy stands.",
-    "BAJAJ-AUTO": "New on avoid: November sales flat at 4,54,935 vs about 5,10,000 expected; stock -3% to ₹10,234 on 1 Dec.",
+    "BSE": "In buy ideas: HDFC Securities Buy ₹4,450 (26 Nov). New: approval to launch F&O on the MSCI BSE India index (3 Dec news).",
+    "APLAPOLLO": "On avoid: Tata Steel scrapped the asset sale but kept the open offer at ₹2,301.40 (2 Dec); stock opened +5.5% at ₹1,675. Special situation, not earnings.",
+    "LAURUSLABS": "In buy ideas. Pharma flat (+0.05%) on 2 Dec; no company news. ICICI Direct ₹2,550 Buy stands.",
+    "BAJAJ-AUTO": "On avoid after November sales missed (flat at 4,54,935 vs about 5,10,000 expected); fell 3% to ₹10,234 on 1 Dec. Autos flat on 2 Dec.",
     "TVSMOTOR": "New on avoid: November sales missed; stock reportedly down over 6% on 1 Dec."
   },
   "disclaimer": "Researched ideas from public results and broker targets, not investment advice and not guaranteed. Prices are approximate (some are broker reference prices or implied from a stated upside); check the live quote before trading."
