@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "market_summary": "Markets bounced on Fri 11 Dec: the Nifty rose 0.79% to 25,921.80 and the Sensex 0.91% to 84,605.19, led by autos (+1.64%) and banks (+1.07%) as Brent fell about 4.5% to near $86-87, while IT (-0.88%) and metals (-0.87%) fell and smallcaps slipped 0.40% (breadth negative, 1,626 up vs 2,003 down). Provisional flows on 11 Dec: FIIs sold ₹444 cr and DIIs bought ₹1,272 cr (December so far FIIs -₹1,253 cr, DIIs +₹25,696 cr); India VIX rose 2.2% to about 14.85. GIFT Nifty was near 26,079 early Monday after the S&P 500 rose 0.28% and Nasdaq 100 1.09% on Friday; 26,000-26,150 is the resistance analysts watch, and no notable Indian results are due today (results season is over), so ideas are carried from Q2 results with updated context.",
+  "date": "2026-12-15",
+  "market_summary": "Markets ended flat on Mon 14 Dec: the Nifty rose 9.70 points (0.04%) to 25,931.50 and the Sensex slipped 2.6 points to 84,602.55, after giving up an early push above 26,000. Pharma and realty were strongest (Sun Pharma up about 2.5% early, Glenmark +2% on a trial readout), while IT, FMCG and PSU banks fell (Trent, ITC, Infosys, IndiGo, TCS and SBI were the biggest Sensex losers) and mid/smallcaps ended slightly lower. Provisional flows on 14 Dec: FIIs bought ₹1,742 cr and DIIs ₹812 cr (December so far FIIs +₹489 cr, DIIs +₹26,508 cr); India VIX for 14 Dec was not found (14.84 on 11 Dec). GIFT Nifty was near 26,060 (+0.25%) early Tuesday despite the S&P 500 falling 1.15% and Nasdaq 100 1.37% overnight and Asia trading lower, with Brent near $84.6; 25,950-26,080 is the resistance band analysts watch and 25,860-25,800 support. No notable Indian results are due today (results season is over), so ideas are carried from Q2 results with updated context.",
   "buy_ideas": [
     {
       "symbol": "ENRIN",
@@ -9,7 +9,7 @@
       "target": 3806,
       "target_source": "Prabhudas Lilladher (Buy, ₹3,806), via Trendlyne 8 Dec 2026; on 10 Dec ICICIDirect said Buy for ₹4,000 (stop ₹2,800) and Canara Bank Securities Buy for ₹3,680 short term (stop ₹3,252), via Business Today",
       "thesis": "Q4 FY26 (Jul-Sep) revenue rose 30.4% to ₹3,453 cr and net profit 81.5% to ₹653 cr; new orders rose 92.1% to ₹4,514 cr and the order backlog hit a record ₹20,360 cr. FY26 revenue crossed ₹10,000 cr. It is one of three Indian players with HVDC capability and is investing ₹2,060 cr in transformer capacity. Prabhudas Lilladher raised FY27 EPS estimates 7.8% and FY28 3.5%; its ₹3,806 target is about 12% above the 10 Dec close of ₹3,392. On 10 Dec the stock rose as much as 2.6% to ₹3,463.50 on a trendline breakout above about ₹3,300 and closed up 0.5% while the Nifty fell 0.94%; it trades above its 20/50/100/200-day averages (RSI 65). A ₹12 dividend was recommended.",
-      "risks": "It gave up most of the 10 Dec intraday gain, and is still about 15% below its ₹3,966.80 high of May 2026. The stock spiked 9% intraday on results day (26 Nov) then pared to about +4% at ₹3,086. Power-equipment valuations are high and backlog execution can slip. EBITDA margin not found. Infrastructure fell more than 1% on 10 Dec. No company news or closing price found for 11 Dec; ₹3,392 is the 10 Dec close. Nifty rose 0.79% to 25,921.80 on Fri 11 Dec and GIFT Nifty was near 26,079 early Monday, with 26,000-26,150 as resistance; check the live quote.",
+      "risks": "It gave up most of the 10 Dec intraday gain, and is still about 15% below its ₹3,966.80 high of May 2026. The stock spiked 9% intraday on results day (26 Nov) then pared to about +4% at ₹3,086. Power-equipment valuations are high and backlog execution can slip. EBITDA margin not found. Infrastructure fell more than 1% on 10 Dec. No company news or closing price found for 11 Dec; ₹3,392 is the 10 Dec close. Nifty was flat at 25,931.50 on 14 Dec and GIFT Nifty was near 26,060 early Tuesday even though US stocks fell over 1% overnight; check the live quote.",
       "sources": [
         "https://www.businesstoday.in/markets/trending-stocks/story/siemens-energy-shares-technical-breakout-signals-upside-analysts-set-strong-upside-check-targets-572398-2026-12-10",
         "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026",
@@ -18,7 +18,8 @@
         "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
         "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
         "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
-        "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+        "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+        "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
       ]
     },
     {
@@ -28,7 +29,7 @@
       "target": 10500,
       "target_source": "Macquarie (double upgrade to Outperform, ₹10,500), via INDmoney 20 Nov; Morgan Stanley raised its target to ₹10,705 from ₹10,158 on 30 Nov",
       "thesis": "Q2 FY27 revenue rose 23% to ₹7,615 cr, EBITDA 29% to ₹1,191 cr and profit 32% to ₹630 cr; margin widened to 15.6% from 14.9%. Inpatient volumes +14%, occupancy up to 73%, pharmacy (HealthCo) EBITDA +75%. Stock jumped 5.3% to an all-time high of about ₹9,200 on 20 Nov; It closed at ₹9,094 on 30 Nov; Macquarie's ₹10,500 target is about 15% higher, Morgan Stanley raised its target to ₹10,705 on 30 Nov, and Motilal had ₹10,400.",
-      "risks": "Bought after a 5% one-day jump to a record high on 20 Nov, so wait for a dip rather than chasing. Hospital stocks sold off in November on fears of drug-price regulation (Supreme Court query on pharmacy markups); that risk has not gone away. Morgan Stanley's raise came with a trim to FY28 earnings estimates. Rival Fortis is buying 99.2% of Gleneagles Healthcare India for ₹2,182 cr, adding competition in the south. No Apollo-specific news on 9-10 Dec. Traded about 1% higher at midday on 11 Dec (no close found); healthcare was the only sector up on Kotak's list (+0.07%). Nifty rose 0.79% to 25,921.80 on Fri 11 Dec and GIFT Nifty was near 26,079 early Monday, with 26,000-26,150 as resistance; check the live quote.",
+      "risks": "Bought after a 5% one-day jump to a record high on 20 Nov, so wait for a dip rather than chasing. Hospital stocks sold off in November on fears of drug-price regulation (Supreme Court query on pharmacy markups); that risk has not gone away. Morgan Stanley's raise came with a trim to FY28 earnings estimates. Rival Fortis is buying 99.2% of Gleneagles Healthcare India for ₹2,182 cr, adding competition in the south. No Apollo-specific news on 9-10 Dec. Traded about 1% higher at midday on 11 Dec (no close found); healthcare was the only sector up on Kotak's list (+0.07%). Nifty was flat at 25,931.50 on 14 Dec and GIFT Nifty was near 26,060 early Tuesday even though US stocks fell over 1% overnight; check the live quote.",
       "sources": [
         "https://www.indmoney.com/blog/stocks/why-apollo-hospitals-share-is-rising",
         "https://www.5paisa.com/blog/post-market-update-sensex-jumps-900-nifty-tops-25800-november-20-2026",
@@ -49,7 +50,8 @@
         "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
         "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
         "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
-        "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+        "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+        "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
       ]
     },
     {
@@ -59,7 +61,7 @@
       "target": 4660,
       "target_source": "Morgan Stanley (Overweight kept, target raised from ₹4,220), 3 Dec 2026, via Business Upturn",
       "thesis": "Q2 FY27 profit rose about 130% to ₹454.57 cr and revenue 114% to ₹799.66 cr, as options notional daily turnover jumped about 225% on gold and silver swings (H1 profit +117% to ₹868 cr, EBITDA margin about 75%). Morgan Stanley then raised its earnings estimates on 3 Dec after strong November trading (FY27 profit +3%, FY28-29 +9%) and lifted its target to ₹4,660 from ₹4,220. The stock traded at ₹4,040.80 midday on 7 Dec (-1.74%); the target is about 15% above that.",
-      "risks": "Valuation is rich (P/E about 58, P/B about 30), and earnings depend on bullion volatility and retail options volumes that can fade fast or be curbed by new rules; after Q2 the shares fell 5-7% despite profit more than doubling. The stock is near its ₹4,120 52-week high and no price after 7 Dec was found, so wait for a dip. MCX gold fell 0.15% and silver 0.68% on 11 Dec, so bullion volatility (the volume driver) was calm. Nifty rose 0.79% to 25,921.80 on Fri 11 Dec and GIFT Nifty was near 26,079 early Monday, with 26,000-26,150 as resistance; check the live quote.",
+      "risks": "Valuation is rich (P/E about 58, P/B about 30), and earnings depend on bullion volatility and retail options volumes that can fade fast or be curbed by new rules; after Q2 the shares fell 5-7% despite profit more than doubling. The stock is near its ₹4,120 52-week high and no price after 7 Dec was found, so wait for a dip. MCX gold fell 0.15% and silver 0.68% on 11 Dec, so bullion volatility (the volume driver) was calm. Nifty was flat at 25,931.50 on 14 Dec and GIFT Nifty was near 26,060 early Tuesday even though US stocks fell over 1% overnight; check the live quote.",
       "sources": [
         "https://businessupturn.com/finance/stock-market/mcx-share-price-up-2-12-to-rs4-013-50-as-morgan-stanley-raises-target-to-rs4-660-keeps-overweight/",
         "https://univest.in/blogs/mcx-shares-rally-gold-silver-volatility-options-turnover-whats-the-catch-december-2026",
@@ -71,7 +73,8 @@
         "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
         "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
         "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
-        "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+        "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+        "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
       ]
     },
     {
@@ -81,7 +84,7 @@
       "target": 4450,
       "target_source": "HDFC Securities (upgraded to Buy from Add, target raised from ₹4,180), 26 Nov; ICICI Securities Buy ₹4,210, Motilal Oswal Buy ₹4,000",
       "thesis": "Q2 FY27 net profit rose about 45% to ₹809 cr (H1 profit +53%, H1 revenue +49%). HDFC Securities upgraded on 26 Nov citing options market-share gains (premium share 33.5% and notional 48.7% in October vs 32% and 46.8% in Q2), October premium turnover up 53% month on month, and a lower settlement-fund requirement; it raised EPS estimates and values BSE at about 44x FY27 earnings. Stock rose 5.7% to ₹3,990.40 on 26 Nov and traded at ₹4,045 (+1.89%) on 3 Dec after SEBI approval (received 2 Dec) for monthly futures and options on the MSCI BSE India index (165 stocks, about 85% of the market); BSE fell 2.05% to ₹4,030 on 10 Dec (among the biggest Nifty drags), so the ₹4,450 target is about 10% higher. On 3 Dec BSE was in the news for regulatory approval to launch futures and options on the MSCI BSE India index, a new product line.",
-      "risks": "Upside to the ₹4,450 target is only about 10%, and Macquarie (₹4,050), Motilal (₹4,000) and JPMorgan (₹3,960) targets are at or below the current price. Earnings depend on options volumes, which SEBI rules can cut quickly. The Q2 profit figures come from a broker blog, not the filing. Launch date and specs for the MSCI BSE India derivatives are not announced and new contracts take time to build volume. Fell 2.05% on 10 Dec with no company news while unlisted NSE shares reportedly hit a record (market cap above ₹6 lakh cr), so sentiment for exchanges is still positive but the stock is volatile. No news or price found for 11 Dec; financials rose 1.39% that day. Nifty rose 0.79% to 25,921.80 on Fri 11 Dec and GIFT Nifty was near 26,079 early Monday, with 26,000-26,150 as resistance; check the live quote.",
+      "risks": "Upside to the ₹4,450 target is only about 10%, and Macquarie (₹4,050), Motilal (₹4,000) and JPMorgan (₹3,960) targets are at or below the current price. Earnings depend on options volumes, which SEBI rules can cut quickly. The Q2 profit figures come from a broker blog, not the filing. Launch date and specs for the MSCI BSE India derivatives are not announced and new contracts take time to build volume. Fell 2.05% on 10 Dec with no company news while unlisted NSE shares reportedly hit a record (market cap above ₹6 lakh cr), so sentiment for exchanges is still positive but the stock is volatile. No news or price found for 11 Dec; financials rose 1.39% that day. Nifty was flat at 25,931.50 on 14 Dec and GIFT Nifty was near 26,060 early Tuesday even though US stocks fell over 1% overnight; check the live quote.",
       "sources": [
         "https://www.business-standard.com/markets/news/bse-shares-gain-3-hit-4-month-high-on-hdfc-securities-upgrade-to-buy-126112600196_1.html",
         "https://univest.in/blogs/bse-share-price-hdfc-securities-upgrade-buy-target-4450-valuation-levels-26-november-2026",
@@ -96,7 +99,8 @@
         "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
         "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
         "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
-        "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+        "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+        "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
       ]
     },
     {
@@ -106,7 +110,7 @@
       "target": 2550,
       "target_source": "ICICI Direct (Buy), via Trendlyne 17 Nov",
       "thesis": "Q2 FY27 revenue up about 33% to ₹2,206 cr, led by CDMO up about 86%; EBITDA ₹750 cr at a 34% margin (up 962 bps) and profit ₹437 cr. Still the cleanest earnings beat on the list; pharma rose 0.6% on 19 Nov.",
-      "risks": "Upside to target only about 9%. CDMO orders are lumpy. No fresh price found; ₹2,338 is the broker's reference price. Pharma rose in early December (+1.67% on 7 Dec); no company news on 9-10 Dec. Pharma fell 0.11% on 11 Dec (Dr Reddy's -2.97%); no Laurus news. Nifty rose 0.79% to 25,921.80 on Fri 11 Dec and GIFT Nifty was near 26,079 early Monday, with 26,000-26,150 as resistance; check the live quote.",
+      "risks": "Upside to target only about 9%. CDMO orders are lumpy. No fresh price found; ₹2,338 is the broker's reference price. Pharma rose in early December (+1.67% on 7 Dec); no company news on 9-10 Dec. Pharma fell 0.11% on 11 Dec (Dr Reddy's -2.97%); no Laurus news. Pharma was among the strongest sectors on 14 Dec (Sun Pharma, Cipla up); no Laurus-specific news. Nifty was flat at 25,931.50 on 14 Dec and GIFT Nifty was near 26,060 early Tuesday even though US stocks fell over 1% overnight; check the live quote.",
       "sources": [
         "https://trendlyne.com/research-reports/all/",
         "https://www.marketcalls.in/futures-and-options/post-market-report-19-november-2026.html",
@@ -123,7 +127,9 @@
         "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
         "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
         "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
-        "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+        "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+        "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/",
+        "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
       ]
     },
     {
@@ -133,7 +139,7 @@
       "target": 29000,
       "target_source": "ICICI Securities (Buy, reiterated), via Trendlyne 24 Nov",
       "thesis": "Q2 FY27 revenue rose 72.7% and net profit 83.5% year on year, helped by aerospace contract wins from Safran and Airbus. ICICI Securities projects 70% revenue and 91% profit growth a year through FY29; its ₹29,000 target is 18.7% above the price.",
-      "risks": "Price is implied from the 18.7% upside (Trendlyne gave no quote), so check the live price. Very expensive, small-float stock that can swing hard; growth depends on aerospace orders ramping up on time. Smallcaps fell 0.88% on 10 Dec while the defence index rose as much as 2.66% intraday. No PTC-specific news. Smallcaps fell 0.40% on 11 Dec with negative breadth; no PTC news. Nifty rose 0.79% to 25,921.80 on Fri 11 Dec and GIFT Nifty was near 26,079 early Monday, with 26,000-26,150 as resistance; check the live quote.",
+      "risks": "Price is implied from the 18.7% upside (Trendlyne gave no quote), so check the live price. Very expensive, small-float stock that can swing hard; growth depends on aerospace orders ramping up on time. Smallcaps fell 0.88% on 10 Dec while the defence index rose as much as 2.66% intraday. No PTC-specific news. Smallcaps fell 0.40% on 11 Dec with negative breadth; no PTC news. Nifty was flat at 25,931.50 on 14 Dec and GIFT Nifty was near 26,060 early Tuesday even though US stocks fell over 1% overnight; check the live quote.",
       "sources": [
         "https://trendlyne.com/posts/5964031/five-stocks-to-buy-from-analysts-this-week-november-24-2026",
         "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html",
@@ -145,7 +151,8 @@
         "https://upstox.com/news/market-news/stocks/market-wrap-dec-10-sensex-declines-673-pts-nifty-50-ends-at-25-719-as-it-metal-stocks-drag-ril-dips-3/article-204829/",
         "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
         "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
-        "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+        "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+        "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"
       ]
     }
   ],
@@ -253,10 +260,10 @@
   ],
   "watch_today": [],
   "portfolio_notes": {
-    "EICHERMOT": "Moved off buy ideas (not a results miss): weakest name after the 4 Dec RBI hike and no fresh news since. Emkay ₹9,100 Buy stands. Hold; add only on a clear dip.",
-    "SBIN": "Banks led on 11 Dec (Nifty Bank +1.07%, PSU banks +0.60%). CLSA ₹1,325 target stands. Hold.",
+    "EICHERMOT": "Moved off buy ideas (not a results miss): no fresh news since the 4 Dec RBI hike; autos mixed on 14 Dec (M&M up, Maruti down). Emkay ₹9,100 Buy stands. Hold; add only on a clear dip.",
+    "SBIN": "Among the biggest Sensex losers on 14 Dec; PSU banks were the weakest sector (about -2% intraday). CLSA ₹1,325 target stands. Hold; no results news.",
     "APOLLOHOSP": "In buy ideas. About +1% midday on 11 Dec. Macquarie ₹10,500 and Morgan Stanley ₹10,705 stand. Buy on dips only.",
-    "ITC": "FMCG rose 0.84% on 7 Dec. Anand Rathi's ₹325 Buy stands, but Q2 profit fell 18%, so it is not an earnings buy.",
+    "ITC": "Among the biggest Sensex losers on 14 Dec as FMCG fell. Anand Rathi's ₹325 Buy stands, but Q2 profit fell 18%, so it is not an earnings buy.",
     "KALYANKJIL": "No company news; Titan rose 0.88% on 10 Dec. Q2 was strong (revenue +31%, profit +64% incl. about ₹73 cr one-off); UBS ₹950, Jefferies ₹900 Buy. Small positions only.",
     "HINDALCO": "Metals fell 0.87% on 11 Dec after -1.62% on 10 Dec. HSBC's Buy (₹1,350 as reported) stands. Hold.",
     "NATCOPHARM": "No fresh news; ICICI Direct's ₹1,000 Buy still stands. Profit is still well below last year, so only small positions.",
@@ -271,17 +278,17 @@
     "POLICYBZR": "Jumped 7.6% to about ₹1,100 on 23 Nov; still on avoid after the co-founder exit news.",
     "TATASTEEL": "Jefferies kept Buy ₹240 on 9 Dec, expecting the steel safeguard duty to be extended; HSBC Hold ₹185. Not an earnings buy.",
     "PTCIL": "In buy ideas: Q2 revenue +73%, profit +84%; ICICI Securities ₹29,000. Smallcaps -0.40% on 11 Dec.",
-    "BSE": "In buy ideas: fell 2.05% to ₹4,030 on 10 Dec; no news on 11 Dec. HDFC Securities ₹4,450 Buy stands (about 10% upside).",
+    "BSE": "In buy ideas: last price found ₹4,030 (10 Dec); no verified news on 14 Dec. HDFC Securities ₹4,450 Buy stands (about 10% upside).",
     "APLAPOLLO": "On avoid as a special situation; +3% on 9 Dec. Open-offer tendering dates not found yet.",
-    "LAURUSLABS": "In buy ideas. No company news; pharma -0.11% on 11 Dec. ICICI Direct ₹2,550 Buy stands.",
+    "LAURUSLABS": "In buy ideas. Pharma led on 14 Dec; no company news. ICICI Direct ₹2,550 Buy stands.",
     "BAJAJ-AUTO": "On avoid after November sales missed; bounced 2.2% to ₹10,450 on 11 Dec with autos.",
     "TVSMOTOR": "New on avoid: November sales missed; stock reportedly down over 6% on 1 Dec.",
-    "MCX": "In buy ideas: Q2 profit +130%; Morgan Stanley ₹4,660. Bullion was calm on 11 Dec. Last price found ₹4,040.80 on 7 Dec.",
+    "MCX": "In buy ideas: Q2 profit +130%; Morgan Stanley ₹4,660. No fresh price since ₹4,040.80 on 7 Dec.",
     "POWERINDIA": "Removed from buy ideas only because no fresh price or news was found since 17 Nov; IDBI's ₹37,909 Buy still stands. Not a results miss.",
     "ABB": "Removed from buy ideas only because no fresh price or news was found; ICICI Direct ₹8,275 and Motilal ₹8,200 Buy still stand. Profit growth (+8%) was modest.",
     "BAJFINANCE": "On avoid after the RBI hike; -0.37% to ₹1,082 on 8 Dec.",
     "SPICEJET": "On avoid: trading suspended since 10 Dec; moved SAT against BSE's order on 11 Dec.",
-    "ENRIN": "Top buy idea: last close found ₹3,392 (10 Dec) after a trendline breakout; PL ₹3,806, ICICIDirect ₹4,000, Canara ₹3,680 short term. No news on 11 Dec.",
+    "ENRIN": "Top buy idea: last close found ₹3,392 (10 Dec) after a trendline breakout; PL ₹3,806, ICICIDirect ₹4,000, Canara ₹3,680 short term. No news on 11 or 14 Dec.",
     "DATAPATTNS": "On avoid: 8 Dec fighter-jet spike; peer Bharat Forge -4% on 9 Dec.",
     "ETERNAL": "On avoid: +9.84% for the week to ₹408 on the Swiggy news; about -1% midday 11 Dec.",
     "DIXON": "New on avoid: JM Financial downgrade to Reduce ₹12,400; -5.6% on 9 Dec.",
