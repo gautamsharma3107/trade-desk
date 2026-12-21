@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-18",
-  "market_summary": "Markets ended flat on Thu 17 Dec after hitting three-week lows intraday: the Nifty slipped 6.45 points to 25,660.25 and the Sensex rose 49 points to 83,586.55. IT was the weakest sector (about -2%; TCS -2.66%, Infosys -2.48%) and BSE fell 2.24%, while pharma (+1.4%; Zydus +6.4%, Glenmark +5.3%) and PSU banks (+0.6%) gained; midcaps rose 0.4% and smallcaps 0.9%. Provisional flows on 17 Dec: FIIs bought ₹1,472.66 cr (fourth straight day) and DIIs bought ₹1,350.49 cr; India VIX fell 3.29% to 14.11. Brent rose to about $87.4 on Middle East tanker attacks. GIFT Nifty was about 25,760-25,781 early Friday (roughly +75 points) after a big US tech rally (Nasdaq +4.14%, S&P 500 +3.19%); IT stocks may react to Accenture's results. No notable Indian results are due today (Q3 results start in January), so ideas carry over from Q2 results; PTC Industries and BSE were taken off the buy list.",
+  "date": "2026-12-21",
+  "market_summary": "Markets ended slightly higher on Fri 18 Dec after a volatile session: the Nifty rose 68.30 points (0.27%) to 25,728.55 and the Sensex 67.85 points to 83,654.40, but both fell for the week (Nifty about -0.7%, Sensex -1.1%). PSU banks (+3.1%, on a proposed bill to lift the foreign-investment cap in state banks to 49%), pharma (Sun Pharma +4.6%, Cipla +4.5% as the India-US trade pact keeps generics duty-free) and IT (+1.35%) led; BSE jumped 9.2% on a fee revision, while IndiGo, Airtel and private banks fell. Provisional flows on 18 Dec: FIIs bought ₹4,126 cr (fifth straight day, ₹10,393 cr for the week) and DIIs sold ₹151 cr; India VIX fell about 5.5% to 13.39. Brent settled near $90 (+6% for the week) on Middle East tanker attacks. This is a four-day week (markets shut on 25 Dec for Christmas), Parliament's Winter Session starts today with the banking bill on the agenda, and the weekly Nifty expiry is Tuesday. No notable Indian results are due (Q3 results start in January), so ideas carry over from Q2 results.",
   "buy_ideas": [
     {
       "symbol": "ENRIN",
       "name": "Siemens Energy India",
-      "approx_price": 3444,
+      "approx_price": 3429,
       "target": 3806,
       "target_source": "Prabhudas Lilladher (Buy, ₹3,806), via Trendlyne 8 Dec 2026; on 10 Dec ICICIDirect said Buy for ₹4,000 (stop ₹2,800) and Canara Bank Securities Buy for ₹3,680 short term (stop ₹3,252), via Business Today",
-      "thesis": "Q4 FY26 (Jul-Sep) revenue rose 30.4% to ₹3,453 cr and net profit 81.5% to ₹653 cr; new orders rose 92.1% to ₹4,514 cr and the order backlog hit a record ₹20,360 cr. It is one of three Indian players with HVDC capability and is investing ₹2,060 cr in transformer capacity. Prabhudas Lilladher raised FY27 EPS estimates 7.8%; its ₹3,806 target is about 10.5% above the 17 Dec close of ₹3,444 (EquityPandit). The stock rose about 1.1% on 17 Dec, a new close above its ₹3,375-3,414 range of the previous six sessions, while the Nifty was flat; it held up on the 16 Dec sell-off (₹3,405).",
-      "risks": "Still about 13% below its ₹3,966.80 high of May 2026, and power-equipment valuations are high; backlog execution can slip. EBITDA margin not found. The stock spiked 9% on results day (26 Nov) and pared half of it, so moves can reverse fast. No company news on 16-17 Dec. Upside to the PL target is now about 10%; ICICIDirect's ₹4,000 is the higher end.",
+      "thesis": "Q4 FY26 (Jul-Sep) revenue rose 30.4% to ₹3,453 cr and net profit 81.5% to ₹653 cr; new orders rose 92.1% to ₹4,514 cr and the order backlog hit a record ₹20,360 cr. It is one of three Indian players with HVDC capability and is investing ₹2,060 cr in transformer capacity. Prabhudas Lilladher raised FY27 EPS estimates 7.8%; its ₹3,806 target is about 11% above the 18 Dec close of ₹3,429 (EquityPandit). The stock has held a tight ₹3,390-3,444 range for five sessions through the mid-December sell-off.",
+      "risks": "Still about 14% below its ₹3,966.80 high of May 2026, and power-equipment valuations are high; backlog execution can slip. EBITDA margin not found. It spiked 9% on results day (26 Nov) and pared half of it, so moves can reverse fast. It slipped 0.44% on 18 Dec, giving back part of the 17 Dec breakout, so the range has not clearly broken. No company news since 10 Dec.",
       "sources": [
         "https://www.equitypandit.com/historical-data/enrin",
         "https://trendlyne.com/posts/5977924/five-stocks-to-buy-from-analysts-this-week-december-8-2026",
@@ -23,35 +23,33 @@
     {
       "symbol": "APOLLOHOSP",
       "name": "Apollo Hospitals",
-      "approx_price": 9566,
+      "approx_price": 9719.5,
       "target": 10500,
       "target_source": "Macquarie (double upgrade to Outperform, ₹10,500), via INDmoney 20 Nov; Morgan Stanley raised its target to ₹10,705 from ₹10,158 on 30 Nov",
-      "thesis": "Q2 FY27 revenue rose 23% to ₹7,615 cr, EBITDA 29% to ₹1,191 cr and profit 32% to ₹630 cr; margin widened to 15.6% from 14.9%. Inpatient volumes +14%, occupancy up to 73%, pharmacy (HealthCo) EBITDA +75%. It held at ₹9,566 on the 16 Dec sell-off (₹9,576.50 on 15 Dec, EquityPandit). Macquarie's ₹10,500 target is about 10% higher; Morgan Stanley raised its target to ₹10,705 on 30 Nov and Motilal has ₹10,400. Hospitals stayed strong on 17 Dec (Max Healthcare +1.67%, pharma index +1.4%).",
-      "risks": "Near its record high after a 5% jump on 20 Nov, so buy dips rather than chase. Drug-price regulation risk (Supreme Court query on pharmacy markups) has not gone away. Morgan Stanley's raise came with a trim to FY28 estimates. Rival Fortis is buying Gleneagles Healthcare India, adding competition. No 17 Dec Apollo close was found; check the live quote.",
+      "thesis": "Q2 FY27 revenue rose 23% to ₹7,615 cr, EBITDA 29% to ₹1,191 cr and profit 32% to ₹630 cr; margin widened to 15.6% from 14.9%. Inpatient volumes +14%, occupancy up to 73%, pharmacy (HealthCo) EBITDA +75%. It rose 1.5% to ₹9,719.50 on 18 Dec (HDFC Sky) as pharma and healthcare rallied on the India-US trade pact. Macquarie's ₹10,500 target is about 8% higher; Morgan Stanley raised its target to ₹10,705 on 30 Nov and Motilal has ₹10,400.",
+      "risks": "Near its record high, and upside to Macquarie's target has shrunk to about 8%, so buy dips rather than chase. Drug-price regulation risk (Supreme Court query on pharmacy markups) has not gone away. Morgan Stanley's raise came with a trim to FY28 estimates. Rival Fortis is buying Gleneagles Healthcare India, adding competition.",
       "sources": [
+        "https://hdfcsky.com/news/market-close-report-today-december-18-2026-nifty-edges-higher-sensex-flatlines-as-oil-surge-ai-pivot-weigh",
         "https://www.equitypandit.com/historical-data/apollohosp",
         "https://www.indmoney.com/blog/stocks/why-apollo-hospitals-share-is-rising",
         "https://businessupturn.com/finance/stock-market/brokerages/stocks-to-watch-on-brokerages-november-30-2026-tata-steel-siemens-energy-bpcl-hero-lt/",
-        "https://www.kotakneo.com/news/sectors/hospital-stocks-recover-after-regulatory-sell-off/",
-        "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed",
-        "https://hdfcsky.com/news/sectoral-snapshot-today-december-17-2026-pharma-stocks-rally-it-shares-slide-2percent-auto-stocks-decline-as-markets-end-flat"
+        "https://www.kotakneo.com/news/sectors/hospital-stocks-recover-after-regulatory-sell-off/"
       ]
     },
     {
       "symbol": "MCX",
       "name": "Multi Commodity Exchange of India",
-      "approx_price": 4053,
+      "approx_price": 4140.5,
       "target": 4660,
       "target_source": "Morgan Stanley (Overweight kept, target raised from ₹4,220), 3 Dec 2026, via Business Upturn",
-      "thesis": "Q2 FY27 profit rose about 130% to ₹454.57 cr and revenue 114% to ₹799.66 cr as options daily turnover jumped about 225% on gold and silver swings (EBITDA margin about 75%). Morgan Stanley raised FY28-29 profit estimates 9% on 3 Dec after strong November trading and lifted its target to ₹4,660. The stock bounced about 2.5% to ₹4,053 on 17 Dec (previous close ₹3,955, Stockezee) after slipping from ₹4,127 on 14 Dec; the target is about 15% above.",
-      "risks": "Valuation is rich (P/E about 58), and earnings depend on bullion volatility and retail options volumes that can fade fast or be curbed by new rules; after Q2 the shares fell 5-7% despite profit more than doubling. Peer BSE fell 2.24% on 17 Dec, so capital-market stocks are swinging; MCX's bounce came on the same day. Gold prices fell for a third day on 17 Dec.",
+      "thesis": "Q2 FY27 profit rose about 130% to ₹454.57 cr and revenue 114% to ₹799.66 cr as options daily turnover jumped about 225% on gold and silver swings (EBITDA margin about 75%). Morgan Stanley raised FY28-29 profit estimates 9% on 3 Dec after strong November trading and lifted its target to ₹4,660. The stock rose for a second day, +2.16% to ₹4,140.50 on 18 Dec (Stockezee), after ₹4,053 on 17 Dec; the target is about 12.5% above. Peer BSE's 9% jump on 18 Dec on higher options fees lifted capital-market stocks.",
+      "risks": "Valuation is rich (P/E about 58), and earnings depend on bullion volatility and retail options volumes that can fade fast or be curbed by new rules; after Q2 the shares fell 5-7% despite profit more than doubling. Up about 4.7% in two sessions, so don't chase a gap-up; capital-market stocks have swung sharply all month.",
       "sources": [
         "https://www.stockezee.com/stocks/mcx",
         "https://www.equitypandit.com/historical-data/mcx",
         "https://businessupturn.com/finance/stock-market/mcx-share-price-up-2-12-to-rs4-013-50-as-morgan-stanley-raises-target-to-rs4-660-keeps-overweight/",
         "https://univest.in/blogs/mcx-shares-rally-gold-silver-volatility-options-turnover-whats-the-catch-december-2026",
-        "https://hdfcsky.com/news/gold-rate-today-17-december-2026-check-gold-price-of-24k-22k-18k-in-mumbai-kolkata-delhi-other-indian-cities-as-24k-rate-falls-rs110-per-10-gm",
-        "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
+        "https://univest.in/blogs/bse-shares-jump-5-5-percent-higher-options-transaction-charges-new-rates-brokerage-target-prices-december-18-2026"
       ]
     }
   ],
@@ -118,7 +116,7 @@
     },
     {
       "symbol": "ALKEM",
-      "reason": "USFDA warning letter for its Daman plant, which brings in about 9% of revenue. US approvals from that site can stall; wait for the remediation plan."
+      "reason": "USFDA warning letter for its Daman plant, which brings in about 9% of revenue. US approvals from that site can stall; wait for the remediation plan. Rose 3.3% on 18 Dec in the sector-wide pharma rally; a sector move, not a fix for the warning letter."
     },
     {
       "symbol": "POLICYBZR",
@@ -178,17 +176,17 @@
     },
     {
       "symbol": "LUPIN",
-      "reason": "Legal cost, not results: its US arm agreed on 11 Dec to pay $30 million to settle US anti-competitive-conduct litigation (court approval pending). Small versus its size, but wait for the hit to be booked. Rose 2.4% on 16 Dec as pharma held up; the settlement is small, so this can come off the list once booked."
+      "reason": "Legal cost, not results: its US arm agreed on 11 Dec to pay $30 million to settle US anti-competitive-conduct litigation (court approval pending). Small versus its size, but wait for the hit to be booked. Rose 2.4% on 16 Dec as pharma held up; the settlement is small, so this can come off the list once booked. Rose about 2.5% on 18 Dec in the pharma rally on the India-US trade pact."
     }
   ],
   "watch_today": [],
   "portfolio_notes": {
     "EICHERMOT": "Autos fell 0.4% on 17 Dec; no Eicher price or news found. Emkay ₹9,100 Buy stands. Hold.",
-    "SBIN": "Rose about 1% to ₹1,085 on 17 Dec as PSU banks bounced after the 16 Dec drop. CLSA ₹1,325 stands. Hold.",
-    "APOLLOHOSP": "In buy ideas: ₹9,566 on 16 Dec, held up in the sell-off; hospitals firm on 17 Dec. Macquarie ₹10,500. Buy on dips only.",
+    "SBIN": "Rose 2.27% to ₹1,107.40 on 18 Dec as PSU banks jumped 3% on a proposed bill to raise the foreign-investment cap in state banks to 49% from 20%; Parliament's session starts today. CLSA ₹1,325 stands. Hold.",
+    "APOLLOHOSP": "In buy ideas: +1.5% to ₹9,719.50 on 18 Dec. Macquarie ₹10,500 (about 8% upside). Buy on dips only.",
     "ITC": "Rose 1.49% to ₹303.15 on 17 Dec, a top Nifty gainer. Anand Rathi ₹325 Buy stands, but Q2 profit fell 18%, so not an earnings buy.",
     "KALYANKJIL": "Export jewellers (Goldiam, Vaibhav Global) jumped on the trade deal on 15 Dec, but Kalyan is mainly a domestic retailer and no Kalyan move was found. UBS ₹950, Jefferies ₹900 Buy. Small positions only.",
-    "HINDALCO": "Signed an MoU with Rio Tinto on 16 Dec to explore a JV adding about 3.75 lakh tonnes a year of aluminium smelting at Mahan (Rio minority stake plus technology). Positive long-term; HSBC Buy stands. Hold.",
+    "HINDALCO": "Rose 2.38% to ₹935.95 on 18 Dec as LME copper rose 3.1%. Rio Tinto JV MoU (16 Dec) and HSBC Buy stand. Hold.",
     "NATCOPHARM": "No fresh news; ICICI Direct's ₹1,000 Buy still stands. Profit is still well below last year, so only small positions.",
     "KPRMILL": "Textile exporters rallied up to 9% on 15 Dec on the India-US deal (Gokaldas, Welspun Living, Kitex); no KPR-specific move found. ICICI Direct's ₹1,400 target stands.",
     "WEWORK": "No fresh news or price; ICICI Securities' ₹933 target still stands.",
@@ -201,28 +199,29 @@
     "POLICYBZR": "Jumped 7.6% to about ₹1,100 on 23 Nov; still on avoid after the co-founder exit news.",
     "TATASTEEL": "Rose 1.18% to ₹161.88 on 16 Dec, a top Nifty gainer. Jefferies Buy ₹240 stands. Not an earnings buy.",
     "PTCIL": "Removed from buy ideas: fell from ₹27,625 (4 Dec) to ₹23,725 (9 Dec), about 14% in three sessions with no company catalyst found, and no fresh price since. ICICI Securities' ₹29,000 Buy still stands; not a results miss. If you hold it, consider a tight stop.",
-    "BSE": "Removed from buy ideas: fell 2.24% to ₹3,947.50 on 17 Dec, its third sharp drop in about a week with no company news. HDFC Securities' ₹4,450 Buy still stands; not a results miss. If you hold it, keep a stop; wait for it to steady before adding.",
+    "BSE": "Jumped 9.2% to ₹4,317.10 on 18 Dec after raising Sensex/Bankex options charges 9.2% from 1 Jan (cash charges cut 20%); brokers upgraded with targets of ₹4,800-5,150 and one estimates about 6% more FY28 revenue. Positive, but it is a one-day spike on a pricing change, not results: hold if you own it, don't chase; wait for a pullback before adding back.",
     "APLAPOLLO": "On avoid as a special situation; +3% on 9 Dec. Open-offer tendering dates not found yet.",
     "LAURUSLABS": "Removed from buy ideas: Goldman Sachs rated it Sell on 16 Dec (CRDMO note). If you hold it, consider trimming or a tight stop; ICICI Direct's ₹2,550 Buy still stands.",
     "BAJAJ-AUTO": "On avoid after November sales missed; about -1.3% to ₹10,348 on 17 Dec.",
     "TVSMOTOR": "On avoid: November sales missed; -3.47% on 16 Dec.",
-    "MCX": "In buy ideas: bounced 2.5% to ₹4,053 on 17 Dec. Morgan Stanley ₹4,660 Overweight stands.",
+    "MCX": "In buy ideas: +2.16% to ₹4,140.50 on 18 Dec. Morgan Stanley ₹4,660 Overweight stands. Don't chase a gap-up.",
     "POWERINDIA": "Removed from buy ideas only because no fresh price or news was found since 17 Nov; IDBI's ₹37,909 Buy still stands. Not a results miss.",
     "ABB": "Removed from buy ideas only because no fresh price or news was found; ICICI Direct ₹8,275 and Motilal ₹8,200 Buy still stand. Profit growth (+8%) was modest.",
     "BAJFINANCE": "On avoid after the RBI hike; -0.37% to ₹1,082 on 8 Dec.",
     "SPICEJET": "On avoid: SAT dismissed its appeal against the trading suspension on 15 Dec.",
-    "ENRIN": "Top buy idea: rose to ₹3,444 on 17 Dec, a close above its two-week range. PL ₹3,806, ICICIDirect ₹4,000.",
+    "ENRIN": "Top buy idea: ₹3,429 on 18 Dec (-0.44%), still in its ₹3,390-3,444 range. PL ₹3,806, ICICIDirect ₹4,000.",
     "DATAPATTNS": "On avoid: 8 Dec fighter-jet spike; peer Bharat Forge -4% on 9 Dec.",
     "ETERNAL": "On avoid, but Bernstein raised its target to ₹500 from ₹350 on 16 Dec. Wait for a pullback.",
     "DIXON": "New on avoid: JM Financial downgrade to Reduce ₹12,400; -5.6% on 9 Dec.",
     "UPL": "New on avoid: demerger scrapped, ₹6,085 cr stake buyout; HSBC ₹680 and Jefferies ₹670 Buy.",
     "RELIANCE": "On avoid: -2.47% to ₹1,239.60 on 16 Dec.",
-    "LUPIN": "On avoid for the $30m US settlement; +2.4% on 16 Dec.",
+    "LUPIN": "On avoid for the $30m US settlement; +2.5% on 18 Dec with the pharma rally.",
     "GAIL": "New on avoid: JPMorgan downgrade to Neutral (₹210); -7% on 15 Dec.",
     "PIIND": "New on avoid: Morgan Stanley Underweight, target cut to ₹1,085 on client Kumiai's weak guidance.",
     "ASHOKLEY": "On avoid; fell 1% to ₹147.86 on 17 Dec.",
     "BANKINDIA": "New on avoid: Morgan Stanley Underweight, ₹119 target (27% below 16 Dec close).",
-    "YESBANK": "New on avoid: Citi Sell, ₹16.50 target."
+    "YESBANK": "New on avoid: Citi Sell, ₹16.50 target.",
+    "ALKEM": "On avoid (USFDA warning letter); +3.3% on 18 Dec with the pharma rally."
   },
   "disclaimer": "Researched ideas from public results and broker targets, not investment advice and not guaranteed. Prices are approximate (some are broker reference prices or implied from a stated upside); check the live quote before trading."
 }
