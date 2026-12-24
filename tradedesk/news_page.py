@@ -95,7 +95,7 @@ def render(table: pd.DataFrame, ideas: dict) -> None:
                          .style.format({"Time": "{:%d %b %H:%M}"}),
                          column_config={"Link": st.column_config.LinkColumn("PDF", display_text="open"),
                                         "Details": st.column_config.TextColumn(width="large")},
-                         use_container_width=True, hide_index=True, height=min(38 + 35 * len(ann), 640))
+                         width="stretch", hide_index=True, height=min(38 + 35 * len(ann), 640))
 
     with t_deals:
         deals, errs = load_deals(start, today)
@@ -114,7 +114,7 @@ def render(table: pd.DataFrame, ideas: dict) -> None:
             st.dataframe(deals.style.format({"Date": "{:%d %b}", "Qty": "{:,.0f}", "Price": "₹{:,.2f}",
                                              "Value (₹ cr)": "{:,.1f}"}, na_rep="–")
                          .map(lambda v: color(1 if v == "BUY" else -1 if v == "SELL" else 0), subset=["Side"]),
-                         use_container_width=True, hide_index=True, height=min(38 + 35 * len(deals), 560))
+                         width="stretch", hide_index=True, height=min(38 + 35 * len(deals), 560))
         st.caption("Bulk deal: one client trading over 0.5% of a company's shares in a day. Block deal: a single "
                    "trade of ₹10 crore or more in the special block window. A named fund buying is often watched "
                    "as a signal, but funds also trade for their own reasons.")
@@ -130,7 +130,7 @@ def render(table: pd.DataFrame, ideas: dict) -> None:
         if not net.empty:
             st.markdown("#### Net open-market buying by insiders")
             st.dataframe(net.style.format({"Net buy (₹ cr)": "{:+,.2f}"}).map(color, subset=["Net buy (₹ cr)"]),
-                         use_container_width=True, hide_index=True, height=min(38 + 35 * len(net), 360))
+                         width="stretch", hide_index=True, height=min(38 + 35 * len(net), 360))
         if ins.empty:
             st.info("No insider trades disclosed in this period" + (" for your stocks." if scope == "My stocks" else "."))
         else:
@@ -139,7 +139,7 @@ def render(table: pd.DataFrame, ideas: dict) -> None:
             st.dataframe(show.drop(columns=["Signed value (₹ cr)"]).style.format(
                 {"Disclosed": "{:%d %b %Y}", "Shares": "{:,.0f}", "Value (₹ cr)": "{:,.2f}",
                  "Holding before %": "{:.2f}", "Holding after %": "{:.2f}"}, na_rep="–"),
-                use_container_width=True, hide_index=True, height=min(38 + 35 * len(show), 520))
+                width="stretch", hide_index=True, height=min(38 + 35 * len(show), 520))
         st.caption("Insider trades are disclosures under SEBI's insider-trading rules, filed within two trading days. "
                    "Net buying counts open-market trades only (not gifts, ESOPs or pledges). Promoters buying with "
                    "their own money is the classic positive signal.")

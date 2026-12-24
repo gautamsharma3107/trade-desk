@@ -116,7 +116,7 @@ def render_calendar(table: pd.DataFrame, ideas: dict) -> None:
     show = show[[x for x in cols if x in show]]
     st.dataframe(show.style.format({k: v for k, v in num.items() if k in show}, na_rep="–")
                  .apply(lambda r: ["background-color: rgba(10,132,255,0.12)" if r.get("Yours") else "" for _ in r], axis=1),
-                 use_container_width=True, hide_index=True, height=min(38 + 35 * len(show), 640))
+                 width="stretch", hide_index=True, height=min(38 + 35 * len(show), 640))
     st.download_button("Download CSV", show.to_csv(index=False).encode(), f"results_{start:%Y%m%d}.csv", "text/csv",
                        key="ec_csv")
     st.markdown("<div class='td-src'>Dates: NSE event calendar / board meetings (companies can move them). "
@@ -230,7 +230,7 @@ def render_feed(table: pd.DataFrame, ideas: dict) -> None:
                                    "Margin %": "{:.1f}", **{k: "{:+.1f}" for k in pct}}, na_rep="–")
                  .map(color, subset=pct),
                  column_config={"Filing": st.column_config.LinkColumn("Filing", display_text="open")},
-                 use_container_width=True, hide_index=True, height=min(38 + 35 * len(out), 560))
+                 width="stretch", hide_index=True, height=min(38 + 35 * len(out), 560))
 
     for i in [i for i in to_score if df.at[i, "Yours"] or sample]:
         v, r = verdicts[i], df.loc[i]
@@ -296,7 +296,7 @@ def render_scorecard(table: pd.DataFrame, ideas: dict) -> None:
     pct = [c_ for c_ in ("Avg 1-day %", "Best 1-day %", "Worst 1-day %", "Avg 5-day %", "Follow-through %")
            if c_ in out]
     st.dataframe(out.style.format({k: "{:+.1f}" for k in pct} | {"Avg size of move %": "{:.1f}"}, na_rep="–")
-                 .map(color, subset=pct), use_container_width=True, hide_index=True)
+                 .map(color, subset=pct), width="stretch", hide_index=True)
     st.caption("1-day: last close before the news could trade → close of the first session after it. 5-day: to the "
                "5th session. Avg size of move ignores direction: how much the stock usually swings on results. "
                "Follow-through: positive means the first day's move usually kept going over the week; negative "
@@ -313,14 +313,14 @@ def render_scorecard(table: pd.DataFrame, ideas: dict) -> None:
     fig.add_scatter(x=d["label"], y=d["d5"], name="5-day %", mode="markers+lines",
                     line=dict(color=AMBER, width=1), marker=dict(size=8))
     fig.update_layout(height=300, legend=dict(orientation="h", y=1.1), yaxis_title="%")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
     show = d[["filed", "reaction_day", "base", "gap", "d1", "d5", "d20"]].rename(columns={
         "filed": "Results filed", "reaction_day": "Reaction day", "base": "Close before", "gap": "Gap at open %",
         "d1": "1-day %", "d5": "5-day %", "d20": "20-day %"}).sort_values("Results filed", ascending=False)
     pc = ["Gap at open %", "1-day %", "5-day %", "20-day %"]
     st.dataframe(show.style.format({"Results filed": "{:%d %b %Y %H:%M}", "Reaction day": "{:%d %b %Y}",
                                     "Close before": "₹{:,.2f}", **{k: "{:+.1f}" for k in pc}}, na_rep="–")
-                 .map(color, subset=pc), use_container_width=True, hide_index=True)
+                 .map(color, subset=pc), width="stretch", hide_index=True)
     st.markdown("<div class='td-src'>Results times: NSE financial-results filings (falls back to Yahoo earnings "
                 "dates). Prices: Yahoo Finance daily closes, not adjusted for dividends.</div>",
                 unsafe_allow_html=True)

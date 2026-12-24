@@ -122,10 +122,8 @@ def keys_for(symbols: list[str], token: str | None) -> dict[str, str]:
 
 # ---------------------------------------------------------------- header strip
 def header(token: str | None) -> None:
-    now = market.now_ist()
-    status = market.market_status(now)
-    cells = [("India time", f"{now:%d %b, %I:%M %p}", ""),
-             ("NSE", status.title(), "up" if status == "OPEN" else "dn" if status == "CLOSED" else "")]
+    """Index ticker strip (Nifty, Sensex, VIX, USD/INR, ...). Time and market status sit in the page header."""
+    cells = []
     got = {}
     if token:
         q, _ = live_quotes(token, tuple(k for _, k, _ in market.INDICES))
@@ -145,8 +143,9 @@ def header(token: str | None) -> None:
     for lbl in [i[0] for i in market.INDICES] + [g[0] for g in market.GLOBAL]:
         if lbl in got:
             last, pct = got[lbl]
-            cells.append((lbl, f"{last:,.2f} {pct:+.2f}%", updown(pct)))
-    bar(cells)
+            cells.append((lbl, f"{last:,.2f} <small>{pct:+.2f}%</small>", updown(pct)))
+    if cells:
+        bar(cells)
 
 
 # ---------------------------------------------------------------- stock list
@@ -227,9 +226,15 @@ def render_markets(token: str | None, table: pd.DataFrame, ideas: dict) -> None:
     df, notes = quote_table(universe, token)
     for n in notes:
         st.caption(n)
-    if df.empty or "ltp" not in df:
-        st.warning("No prices came back from any source. Try again in a minute.")
-        return
+    if df.empty or "ltp" not in df or df["ltp"].isna().all():
+        st.warning("No prices came back from any source. Showing sample prices so you can see the layout; "
+                   "press Refresh in a minute.")
+        df = pd.DataFrame([{"Symbol": r.symbol, "Name": r.name, "Sector": r.sector,
+                            **market.stats_from_history(demo.symbol_history(r.symbol)), "src": "Sample"}
+                           for r in universe.itertuples()])
+    for col in ("change", "change_pct", "from_high_pct", "ret_1m", "ret_1y", "high_52w", "low_52w"):
+        if col not in df:  # Upstox answered but Yahoo didn't: no 52-week or return columns
+            df[col] = float("nan")
 
     have = df.dropna(subset=["ltp"])
     up, down = int((have["change_pct"] > 0).sum()), int((have["change_pct"] < 0).sum())
@@ -251,7 +256,7 @@ def render_markets(token: str | None, table: pd.DataFrame, ideas: dict) -> None:
         num["Volume"] = "{:,.0f}"
         st.dataframe(show.style.format({k: v for k, v in num.items() if k in show}, na_rep="–")
                      .map(color, subset=[c for c in ["Chg", "Chg %", "1M %", "1Y %"] if c in show]),
-                     use_container_width=True, hide_index=True, height=min(38 + 35 * len(show), 720))
+                     width="stretch", hide_index=True, height=min(38 + 35 * len(show), 720))
     with right:
         for title, part in (("Top gainers", have.nlargest(6, "change_pct")), ("Top losers", have.nsmallest(6, "change_pct"))):
             st.markdown(f"#### {title}")
@@ -264,15 +269,15 @@ def render_markets(token: str | None, table: pd.DataFrame, ideas: dict) -> None:
     if len(have) > 3:
         hm = have.assign(size=1.0, label=have["Symbol"] + "<br>" + have["change_pct"].map("{:+.2f}%".format))
         fig = px.treemap(hm, path=[px.Constant("Market"), "Sector", "label"], values="size", color="change_pct",
-                         color_continuous_scale=[[0, RED], [0.5, "#8E8E93"], [1, GREEN]], color_continuous_midpoint=0,
+                         color_continuous_scale=[[0, RED], [0.5, "#94A3B8"], [1, GREEN]], color_continuous_midpoint=0,
                          range_color=[-3, 3], height=420)
-        fig.update_traces(hovertemplate="%{label}<extra></extra>", textfont_family="IBM Plex Mono")
+        fig.update_traces(hovertemplate="%{label}<extra></extra>", textfont_size=12)
         fig.update_layout(coloraxis_showscale=False, margin=dict(l=0, r=0, t=10, b=0))
         st.markdown("#### Heatmap · change today")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     srcs = sorted(set(df["src"].dropna()) - {""})
     st.markdown(f"<div class='td-src'>Prices: {', '.join(srcs) or '–'} · fetched {market.now_ist():%H:%M:%S} IST · "
-                f"stock list: {eq_src} · Nifty 50 members as of mid-2026 (edit data/nifty50.csv)</div>",
+                f"stock list: {eq_src if len(eq_src) < 90 else eq_src.split(' (')[0]} · Nifty 50 members as of mid-2026 (edit data/nifty50.csv)</div>",
                 unsafe_allow_html=True)
 
 
@@ -337,14 +342,14 @@ def _show_chain(c: dict, source_note: str) -> None:
         st.markdown("#### Sells → to whom")
         sells = pd.DataFrame(c.get("sells", [])).rename(columns={"what": "Sells", "share": "Share of revenue",
                                                                   "to": "To whom"})
-        st.dataframe(sells, use_container_width=True, hide_index=True)
+        st.dataframe(sells, width="stretch", hide_index=True)
         if c.get("customers"):
             st.markdown(f"<div class='td-panel'><span class='k'>Customers</span><br>{c['customers']}</div>",
                         unsafe_allow_html=True)
     with b:
         st.markdown("#### Buys ← from whom")
         st.dataframe(pd.DataFrame(c.get("buys", [])).rename(columns={"what": "Buys", "from": "From whom"}),
-                     use_container_width=True, hide_index=True)
+                     width="stretch", hide_index=True)
         for key, label in (("suppliers", "Suppliers"), ("related_parties", "Related parties"),
                            ("notes", "Ownership note")):
             if c.get(key):
@@ -406,7 +411,7 @@ def _shareholders(sc: dict, yp: dict, nse: dict) -> None:
         m[1].metric("Public (incl. FIIs, DIIs, retail)", _fmt(last["Public %"], "{:.2f}%"))
         m[2].metric("Filed", str(last["Filed"] or "–")[:11])
         with st.expander("All NSE shareholding filings (full XBRL has every category and holders over 1%)"):
-            st.dataframe(official.iloc[::-1], use_container_width=True, hide_index=True,
+            st.dataframe(official.iloc[::-1], width="stretch", hide_index=True,
                          column_config={"XBRL": st.column_config.LinkColumn("XBRL filing", display_text="open")})
     long = market.shareholding_long(sc.get("shareholding", pd.DataFrame()))
     if not long.empty:
@@ -418,7 +423,7 @@ def _shareholders(sc: dict, yp: dict, nse: dict) -> None:
             fig = px.bar(latest, x="Percent", y="Category", orientation="h", text=latest["Percent"].map("{:.2f}%".format),
                          height=260, color="Category")
             fig.update_layout(showlegend=False, yaxis_title="", xaxis_title="% of shares")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             retail = latest[latest["Category"].str.lower().str.startswith("public")]["Percent"].sum()
             st.caption(f"Non-retail (promoters, FIIs, DIIs, government): {100 - retail:.2f}%. "
                        "'Public' includes retail plus non-institutional holders such as HNIs and corporates.")
@@ -426,18 +431,18 @@ def _shareholders(sc: dict, yp: dict, nse: dict) -> None:
             st.markdown("#### Trend by quarter")
             fig = px.line(long, x="Quarter", y="Percent", color="Category", markers=True, height=300)
             fig.update_layout(yaxis_title="%", xaxis_title="", legend=dict(orientation="h", y=-0.25))
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
     named = pd.DataFrame(sc.get("holders") or [])
     if not named.empty:
         named = named[~named["Category"].str.startswith("Public")].sort_values("Stake %", ascending=False)
         st.markdown("#### Named holders (non-retail)")
-        st.dataframe(named.style.format({"Stake %": "{:.2f}%"}), use_container_width=True, hide_index=True,
+        st.dataframe(named.style.format({"Stake %": "{:.2f}%"}), width="stretch", hide_index=True,
                      height=min(38 + 35 * len(named), 420))
     for key, title in (("institutional_holders", "Institutions (Yahoo)"), ("mutualfund_holders", "Mutual funds (Yahoo)")):
         h = (yp.get("holders") or {}).get(key)
         if isinstance(h, pd.DataFrame) and not h.empty:
             with st.expander(title):
-                st.dataframe(h, use_container_width=True, hide_index=True)
+                st.dataframe(h, width="stretch", hide_index=True)
     if not long.empty or not named.empty:
         st.caption("Category split (FIIs, DIIs, government, public) and named holders: Screener.in, compiled from "
                    "the same quarterly exchange filings.")
@@ -489,7 +494,7 @@ def render_company(token: str | None, table: pd.DataFrame, anthropic_key: str = 
 
     if not hist.empty:
         days = {"1M": 22, "6M": 126, "1Y": 252, "3Y": 756, "5Y": 1260}[rng]
-        st.plotly_chart(_price_chart(hist.tail(days), sym), use_container_width=True)
+        st.plotly_chart(_price_chart(hist.tail(days), sym), width="stretch")
     elif herr:
         st.caption(f"Price history unavailable: {herr}")
 
@@ -512,25 +517,25 @@ def render_company(token: str | None, table: pd.DataFrame, anthropic_key: str = 
             st.markdown("#### As filed with NSE")
             money = {c: "{:,.0f}" for c in res.columns if "₹ cr" in c}
             st.dataframe(res.style.format({**money, "EPS (₹)": "{:.2f}", "Net margin %": "{:.1f}%"}, na_rep="–"),
-                         use_container_width=True, hide_index=True)
+                         width="stretch", hide_index=True)
             st.caption("Last five quarters from NSE's results filings, converted from ₹ lakh to ₹ crore.")
         q = sc.get("quarters", pd.DataFrame())
         if isinstance(q, pd.DataFrame) and not q.empty:
             with st.expander("Longer history (Screener.in)", expanded=res.empty):
-                st.dataframe(q.iloc[:, -12:], use_container_width=True)
+                st.dataframe(q.iloc[:, -12:], width="stretch")
                 st.caption("₹ crore. Consolidated where available.")
         elif res.empty:
             st.info("Quarterly results couldn't be loaded right now.")
     with t_files:
         if reports:
             st.markdown("#### Annual reports (NSE)")
-            st.dataframe(pd.DataFrame(reports), use_container_width=True, hide_index=True,
+            st.dataframe(pd.DataFrame(reports), width="stretch", hide_index=True,
                          column_config={"Link": st.column_config.LinkColumn("PDF", display_text="open")})
         if brsr:
             st.markdown("#### Business Responsibility & Sustainability Reports (NSE)")
             st.caption("BRSR Section A lists products sold, markets served and customer types; Principle 1 gives "
                        "how concentrated purchases and sales are.")
-            st.dataframe(pd.DataFrame(brsr), use_container_width=True, hide_index=True,
+            st.dataframe(pd.DataFrame(brsr), width="stretch", hide_index=True,
                          column_config={"Link": st.column_config.LinkColumn("File", display_text="open")})
         st.markdown("#### Official pages")
         st.markdown("\n".join(f"- [{k}]({v})" for k, v in filings.official_links(sym, title).items()))
@@ -609,12 +614,12 @@ def render_pnl(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
     with a:
         st.markdown("#### By segment")
         st.dataframe(seg.style.format({"Gross P&L": "₹{:,.0f}", "Charges": "₹{:,.0f}", "Net P&L": "₹{:,.0f}"})
-                     .map(color, subset=["Gross P&L", "Net P&L"]), use_container_width=True, hide_index=True)
+                     .map(color, subset=["Gross P&L", "Net P&L"]), width="stretch", hide_index=True)
         st.markdown("#### By type (for tax)")
         sm = pnl.summary(df)
         st.dataframe(sm[["Segment", "Trades", "Win rate", "Turnover", "Gross P&L", "Tax head"]]
                      .style.format({"Win rate": "{:.0f}%", "Turnover": "₹{:,.0f}", "Gross P&L": "₹{:,.0f}"})
-                     .map(color, subset=["Gross P&L"]), use_container_width=True, hide_index=True)
+                     .map(color, subset=["Gross P&L"]), width="stretch", hide_index=True)
     with b:
         mo = pnl.monthly(df)
         fig = px.bar(mo, x="month", y="pnl", color="bucket", height=320, labels={"pnl": "₹", "month": "", "bucket": ""})
@@ -622,7 +627,7 @@ def render_pnl(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
         fig.add_trace(go.Scatter(x=cum["booked"], y=cum["cum"], name="Cumulative", line=dict(color=AMBER, width=2)))
         fig.update_layout(barmode="relative", legend=dict(orientation="h", y=-0.2), xaxis_tickformat="%b %y")
         st.markdown("#### Month by month")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.caption(f"Worst drawdown in realised P&L: {INR(pnl.max_drawdown(df))}")
 
     bs = pnl.by_stock(df)
@@ -630,15 +635,15 @@ def render_pnl(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
     fmt = {"pnl": "₹{:,.0f}", "turnover": "₹{:,.0f}"}
     with c1:
         st.markdown("#### Best")
-        st.dataframe(bs.head(10).style.format(fmt).map(color, subset=["pnl"]), use_container_width=True, hide_index=True)
+        st.dataframe(bs.head(10).style.format(fmt).map(color, subset=["pnl"]), width="stretch", hide_index=True)
     with c2:
         st.markdown("#### Worst")
         st.dataframe(bs.sort_values("pnl").head(10).style.format(fmt).map(color, subset=["pnl"]),
-                     use_container_width=True, hide_index=True)
+                     width="stretch", hide_index=True)
     with st.expander(f"All {len(df)} closed trades"):
         out = df.drop(columns=["booked"]).sort_values("sell_date", ascending=False)
         st.dataframe(out.style.format({"buy_date": "{:%d %b %y}", "sell_date": "{:%d %b %y}", "pnl": "₹{:,.0f}",
                                        "buy_amount": "₹{:,.0f}", "sell_amount": "₹{:,.0f}"}, na_rep="–")
-                     .map(color, subset=["pnl"]), use_container_width=True, hide_index=True)
+                     .map(color, subset=["pnl"]), width="stretch", hide_index=True)
         st.download_button("Download CSV", out.to_csv(index=False).encode(), f"pnl_{period.start:%Y%m%d}.csv",
                            "text/csv")

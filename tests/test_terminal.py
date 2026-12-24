@@ -91,6 +91,9 @@ def test_market_status():
     assert market.market_status(dt.datetime(2026, 11, 13, 10, 0, tzinfo=ist)) == "OPEN"
     assert market.market_status(dt.datetime(2026, 11, 13, 16, 0, tzinfo=ist)) == "CLOSED"
     assert market.market_status(dt.datetime(2026, 11, 14, 10, 0, tzinfo=ist)) == "CLOSED"
+    # Christmas 2026 is a Friday and an NSE holiday
+    assert market.market_status(dt.datetime(2026, 12, 25, 10, 0, tzinfo=ist)) == "CLOSED"
+    assert market.holiday(dt.date(2026, 12, 25)) == "Christmas"
 
 
 def test_bundled_lists():
@@ -103,3 +106,11 @@ def test_bundled_lists():
         assert c["sells"] and c["buys"], sym
         assert all("what" in x and "to" in x for x in c["sells"]), sym
         assert all("what" in x and "from" in x for x in c["buys"]), sym
+
+
+def test_sample_prices_for_markets_fallback():
+    from tradedesk import demo
+    s = market.stats_from_history(demo.symbol_history("RELIANCE"))
+    assert s["ltp"] > 0 and "from_high_pct" in s and "change_pct" in s
+    # same symbol gives the same sample series
+    assert demo.symbol_history("TCS")["Close"].iloc[-1] == demo.symbol_history("TCS")["Close"].iloc[-1]

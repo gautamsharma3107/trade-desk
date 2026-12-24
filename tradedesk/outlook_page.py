@@ -90,7 +90,7 @@ def render(table: pd.DataFrame, get_candles: Callable[[str], list], demo_mode: b
             "Likely high": "₹{:,.2f}", "Expected ₹": lambda v: _money(v, True),
             "Chance to break even": "{:.0f}%"}, na_rep="–")
         .map(theme.color, subset=["P&L %", "Expected ₹"]),
-        use_container_width=True, hide_index=True, column_config={"Stock": st.column_config.TextColumn(pinned=True)})
+        width="stretch", hide_index=True, column_config={"Stock": st.column_config.TextColumn(pinned=True)})
     st.caption("Break-even price includes the buy and sell charges (and pledge charges for MTF, but not MTF "
                "interest already paid). Chance to break even is the rough chance the price is at or above it "
                f"after {days} trading days.")
@@ -116,7 +116,7 @@ def render(table: pd.DataFrame, get_candles: Callable[[str], list], demo_mode: b
         fig.add_vline(x=0, line_width=1, line_dash="dot")
         fig.update_layout(height=80 + 44 * len(chart), xaxis_title=f"Change from today's price over {days} days (%)",
                           yaxis_title="")
-        st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+        st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
         st.caption("Blue bar: likely range. Dot: middle estimate. Red tick: the rise needed to break even.")
 
     st.subheader("Why each stock leans the way it does")

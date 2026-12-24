@@ -119,12 +119,12 @@ def render(table: pd.DataFrame, ideas: dict) -> None:
     st.dataframe(show.style.format({k: v for k, v in fmt.items() if k in show}, na_rep="–")
                  .map(color, subset=[c for c in ("Sales YoY %", "Profit YoY %", "OPM chg (pts)", "Promoter chg QoQ",
                                                  "Promoter chg 1Y", "FII chg QoQ", "DII chg QoQ") if c in show]),
-                 use_container_width=True, hide_index=True, height=min(38 + 35 * len(show), 640))
+                 width="stretch", hide_index=True, height=min(38 + 35 * len(show), 640))
     if not show.empty:
         st.download_button("Download CSV", show.to_csv(index=False).encode(), "screen.csv", "text/csv", key="sr_csv")
     with st.expander(f"All {len(df)} screened stocks"):
         st.dataframe(df.style.format({k: v for k, v in fmt.items() if k in df}, na_rep="–"),
-                     use_container_width=True, hide_index=True)
+                     width="stretch", hide_index=True)
     if fails and not sample:
         st.caption("No data for: " + ", ".join(fails))
     st.markdown("<div class='td-src'>Fundamentals: Screener.in company pages (consolidated where available), from "

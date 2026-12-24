@@ -51,10 +51,26 @@ def now_ist() -> dt.datetime:
     return dt.datetime.now(IST)
 
 
+# NSE equity trading holidays that fall on weekdays (NSE circular for 2026). Add next year's list when NSE publishes it.
+NSE_HOLIDAYS = {
+    dt.date(2026, 1, 15): "Municipal elections", dt.date(2026, 1, 26): "Republic Day", dt.date(2026, 3, 3): "Holi",
+    dt.date(2026, 3, 26): "Ram Navami", dt.date(2026, 3, 31): "Mahavir Jayanti", dt.date(2026, 4, 3): "Good Friday",
+    dt.date(2026, 4, 14): "Ambedkar Jayanti", dt.date(2026, 5, 1): "Maharashtra Day", dt.date(2026, 5, 28): "Bakri Id",
+    dt.date(2026, 6, 26): "Muharram", dt.date(2026, 9, 14): "Ganesh Chaturthi", dt.date(2026, 10, 2): "Gandhi Jayanti",
+    dt.date(2026, 10, 20): "Dussehra", dt.date(2026, 11, 10): "Diwali Balipratipada",
+    dt.date(2026, 11, 24): "Guru Nanak Jayanti", dt.date(2026, 12, 25): "Christmas",
+}
+
+
+def holiday(day: dt.date) -> str | None:
+    """Name of the NSE trading holiday on this day, if any."""
+    return NSE_HOLIDAYS.get(day)
+
+
 def market_status(now: dt.datetime | None = None) -> str:
-    """NSE cash market hours, ignoring exchange holidays."""
+    """NSE cash market hours, including the exchange's published weekday holidays."""
     now = (now or now_ist()).astimezone(IST)
-    if now.weekday() >= 5:
+    if now.weekday() >= 5 or holiday(now.date()):
         return "CLOSED"
     t = now.time()
     if dt.time(9, 0) <= t < dt.time(9, 15):

@@ -207,3 +207,22 @@ def screen_rows(symbols: list[str]) -> list[dict]:
                     "Promoter chg QoQ": r.choice([0, 0, 0, 0.3, -0.4, 1.2]), "Promoter chg 1Y": r.uniform(-2, 2),
                     "FII chg QoQ": r.uniform(-1.5, 1.5), "DII chg QoQ": r.uniform(-1.5, 1.5)})
     return out
+
+
+def symbol_history(symbol: str, n: int = 250):
+    """Made-up daily OHLCV history for a symbol (stable per symbol), for layouts when no price source answers."""
+    import random
+
+    import pandas as pd
+
+    rnd = random.Random(sum(ord(c) * (i + 1) for i, c in enumerate(symbol)))
+    price = rnd.uniform(150, 4000)
+    drift = rnd.uniform(-0.0006, 0.0012)
+    rows = []
+    for _ in range(n):
+        o = price
+        price = max(5.0, price * (1 + drift + rnd.gauss(0, 0.014)))
+        hi, lo = max(o, price) * (1 + abs(rnd.gauss(0, 0.005))), min(o, price) * (1 - abs(rnd.gauss(0, 0.005)))
+        rows.append({"Open": o, "High": hi, "Low": lo, "Close": price, "Volume": rnd.randint(200_000, 9_000_000)})
+    idx = pd.bdate_range(end=pd.Timestamp.today().normalize(), periods=n)
+    return pd.DataFrame(rows, index=idx)

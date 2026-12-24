@@ -154,9 +154,9 @@ def _confirm(mode: str, trader: Trader | None, ltp: float | None, secret: Callab
         sure = st.checkbox("I've checked the stock, side, quantity and price", key=f"sure_{p['nonce']}")
         pin = st.text_input("Trading PIN", type="password", key=f"pin_{p['nonce']}") if mode == LIVE else ""
         b1, b2 = st.columns(2)
-        go = b1.button(f"Place {t.side} order", type="primary", disabled=not sure, use_container_width=True,
+        go = b1.button(f"Place {t.side} order", type="primary", disabled=not sure, width="stretch",
                        key=f"go_{p['nonce']}")
-        if b2.button("Cancel", use_container_width=True, key=f"back_{p['nonce']}"):
+        if b2.button("Cancel", width="stretch", key=f"back_{p['nonce']}"):
             ss.trade_pending = None
             st.rerun()
     if not go:
@@ -201,7 +201,7 @@ def _order_book(mode: str, trader: Trader | None) -> None:
         cols = [c for c in ("order_timestamp", "trading_symbol", "transaction_type", "quantity", "filled_quantity",
                             "product", "order_type", "price", "trigger_price", "average_price", "status",
                             "status_message", "order_id") if c in df]
-        st.dataframe(df[cols], use_container_width=True, hide_index=True)
+        st.dataframe(df[cols], width="stretch", hide_index=True)
         open_ = [o for o in book if str(o.get("status", "")).lower() in
                  ("open", "trigger pending", "after market order req received", "put order req received",
                   "validation pending", "open pending", "modify pending")]
@@ -222,7 +222,7 @@ def _order_book(mode: str, trader: Trader | None) -> None:
         st.caption(f"No {mode.lower()} orders yet this session.")
         return
     df = pd.DataFrame(log).drop(columns=["ticket", "mode", "instrument_token"], errors="ignore")
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(df, width="stretch", hide_index=True)
     if mode == SANDBOX:
         st.caption("The Upstox sandbox accepts orders but has no order book to read back, "
                    "so this lists the order ids it returned.")
@@ -278,9 +278,9 @@ def _confirm_gtt(mode: str, trader: Trader | None, secret: Callable[[str, str], 
         sure = st.checkbox("I've checked the stock, side, quantity and prices", key=f"gsure_{p['nonce']}")
         pin = st.text_input("Trading PIN", type="password", key=f"gpin_{p['nonce']}") if mode == LIVE else ""
         b1, b2 = st.columns(2)
-        go = b1.button("Create rule", type="primary", disabled=not sure, use_container_width=True,
+        go = b1.button("Create rule", type="primary", disabled=not sure, width="stretch",
                        key=f"ggo_{p['nonce']}")
-        if b2.button("Cancel", use_container_width=True, key=f"gback_{p['nonce']}"):
+        if b2.button("Cancel", width="stretch", key=f"gback_{p['nonce']}"):
             ss.gtt_pending = None
             st.rerun()
     if not go:
@@ -330,7 +330,7 @@ def _gtt_list(mode: str, trader: Trader | None) -> None:
     if not rules:
         st.caption("No rules yet." if mode == LIVE else "No paper rules yet this session.")
         return
-    st.dataframe(pd.DataFrame(rules), use_container_width=True, hide_index=True)
+    st.dataframe(pd.DataFrame(rules), width="stretch", hide_index=True)
     labels = {f"{r['trading_symbol']} ({r['gtt_order_id']})": r["gtt_order_id"] for r in rules}
     pick = st.selectbox("Cancel a rule", list(labels), key="gtt_cancel_pick")
     sure = st.checkbox("Yes, cancel this rule", key=f"gtt_cancel_sure_{labels[pick]}")
