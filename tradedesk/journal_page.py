@@ -51,7 +51,7 @@ def _your_trades(df: pd.DataFrame) -> None:
         st.dataframe(bt.style.format({"Win rate %": "{:.0f}", "Avg win": "₹{:,.0f}", "Avg loss": "₹{:,.0f}",
                                       "Payoff": "{:.2f}", "Per trade": "₹{:,.0f}", "Total": "₹{:,.0f}",
                                       "Days held (avg)": "{:.0f}"}, na_rep="–")
-                     .map(color, subset=["Per trade", "Total"]), use_container_width=True, hide_index=True)
+                     .map(color, subset=["Per trade", "Total"]), width="stretch", hide_index=True)
     with b:
         e = journal.enrich(df).dropna(subset=["ret_pct"])
         fig = px.scatter(e, x="days", y="ret_pct", color="result", hover_name="scrip", height=300,
@@ -59,7 +59,7 @@ def _your_trades(df: pd.DataFrame) -> None:
                          labels={"days": "Days held", "ret_pct": "Return %", "result": ""})
         fig.add_hline(y=0, line_dash="dot")
         st.markdown("#### Return vs days held")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     with st.expander("Every trade"):
         e = journal.enrich(df).sort_values("sell_date", ascending=False)
         show = e[["scrip", "bucket", "buy_date", "sell_date", "days", "qty", "buy_avg", "sell_avg", "pnl", "ret_pct",
@@ -70,7 +70,7 @@ def _your_trades(df: pd.DataFrame) -> None:
         st.dataframe(show.style.format({"Bought": "{:%d %b %y}", "Sold": "{:%d %b %y}", "Qty": "{:,.0f}",
                                         "Buy": "₹{:,.2f}", "Sell": "₹{:,.2f}", "P&L": "₹{:,.0f}",
                                         "Return %": "{:+.1f}"}, na_rep="–")
-                     .map(color, subset=["P&L", "Return %"]), use_container_width=True, hide_index=True)
+                     .map(color, subset=["P&L", "Return %"]), width="stretch", hide_index=True)
         st.download_button("Download journal CSV", show.to_csv(index=False).encode(), "journal.csv", "text/csv",
                            key="jr_csv")
 
@@ -118,7 +118,7 @@ def _ideas(ideas: dict, df: pd.DataFrame, table: pd.DataFrame) -> None:
                                     "Target": "₹{:,.0f}", "Return %": "{:+.1f}", "Best %": "{:+.1f}",
                                     "Worst %": "{:+.1f}", "Days": "{:.0f}"}, na_rep="–")
                  .map(color, subset=[c for c in ("Return %", "Best %", "Worst %") if c in show]),
-                 use_container_width=True, hide_index=True, height=min(38 + 35 * len(show), 560))
+                 width="stretch", hide_index=True, height=min(38 + 35 * len(show), 560))
     st.caption("Each idea is measured from the price given on the day it first appeared (or that day's close) to the "
                "latest close. Best/worst are the highest high and lowest low since. An avoid idea 'worked' if the "
                "stock fell. Acted on = you traded or hold it (matched on symbol). Ideas history lives in "

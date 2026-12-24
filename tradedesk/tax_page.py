@@ -53,7 +53,7 @@ def render(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
                  "Tax"]].rename(columns={"Label": "Head", "Expenses": "Charges deducted"})
     money = ["Gains", "Losses", "Charges deducted", "Net", "After set-off", "Carried forward", "Tax"]
     st.dataframe(show.style.format({k: "₹{:,.0f}" for k in money}).map(color, subset=["Net"]),
-                 use_container_width=True, hide_index=True)
+                 width="stretch", hide_index=True)
     bar([("TAX", INR(est["tax"]), "amb"), ("CESS 4%", INR(est["cess"]), ""), ("TOTAL", INR(est["total"]), "amb"),
          ("LOSSES CARRIED FWD", INR(sum(carried.values())), "dn" if carried else "")])
     for n in notes:
@@ -69,7 +69,7 @@ def render(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
     sched = tax.advance_tax_schedule(est["total"], period.start.year if period.start.month >= 4 else
                                      period.start.year - 1, market.now_ist().date())
     st.dataframe(sched.style.format({"Due by": "{:%d %b %Y}", "Cumulative share": "{:.0f}%",
-                                     "Cumulative amount": "₹{:,.0f}"}), use_container_width=True, hide_index=True)
+                                     "Cumulative amount": "₹{:,.0f}"}), width="stretch", hide_index=True)
     st.caption("If the year's total tax is ₹10,000 or more, pay it in these instalments to avoid interest under "
                "sections 234B/234C. Capital gains only count from the instalment after they're made. TDS on salary "
                "reduces what's due.")
@@ -87,7 +87,7 @@ def render(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
         st.dataframe(losers.style.format({"Qty": "{:,.0f}", "Avg": "₹{:,.2f}", "LTP": "₹{:,.2f}",
                                           "Unrealised loss": "₹{:,.0f}", "Offsets gains": "₹{:,.0f}",
                                           "Tax saved (approx)": "₹{:,.0f}"}),
-                     use_container_width=True, hide_index=True)
+                     width="stretch", hide_index=True)
         st.caption("Selling a holding at a loss books that loss against this year's capital gains. Saving assumes "
                    "it's used against short-term gains first (20%), then long-term (12.5%). India has no wash-sale "
                    "rule, but buy back on a later day, not the same day (a same-day sell and buy is treated as "
@@ -97,7 +97,7 @@ def render(token: str | None, table: pd.DataFrame, demo_mode: bool) -> None:
         st.markdown("#### Use the ₹1.25 lakh long-term exemption")
         st.dataframe(winners.style.format({"Qty": "{:,.0f}", "Unrealised gain": "₹{:,.0f}",
                                            "Tax-free if long-term": "₹{:,.0f}"}),
-                     use_container_width=True, hide_index=True)
+                     width="stretch", hide_index=True)
         st.caption(f"₹{est['ltcg_exempt_left']:,.0f} of this year's long-term exemption is unused. For holdings held "
                    "over 12 months, selling enough to book that much gain and buying back the next day resets your "
                    "cost higher, tax-free. Only shares held over 12 months qualify.")

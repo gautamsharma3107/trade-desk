@@ -90,7 +90,7 @@ def _cash() -> None:
             if who in piv:
                 fig.add_bar(x=piv.index, y=piv[who], name=who, marker_color=c)
         fig.update_layout(barmode="group", height=280, yaxis_title="Net ₹ cr", legend=dict(orientation="h", y=1.1))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     else:
         st.caption("History builds up from today: NSE only publishes the latest day, so the site keeps each day it "
                    "sees. To keep a longer record across restarts, the morning research job can append to "
@@ -120,7 +120,7 @@ def _participants() -> None:
     st.dataframe(show.style.format({c: "{:+,.0f}" for c in show.columns if "net" in c} |
                                    {"Index fut long": "{:,.0f}", "Index fut short": "{:,.0f}",
                                     "Index fut long %": "{:.1f}%"}, na_rep="–")
-                 .map(color, subset=[c for c in show.columns if "net" in c]), use_container_width=True, hide_index=True)
+                 .map(color, subset=[c for c in show.columns if "net" in c]), width="stretch", hide_index=True)
     if df["Date"].nunique() > 1:
         trend = df[df["Participant"].str.upper().isin(["FII", "CLIENT", "PRO", "DII"])]
         fig = go.Figure()
@@ -129,7 +129,7 @@ def _participants() -> None:
             fig.add_scatter(x=t["Date"], y=t["Index fut long %"], name=p, line=dict(color=c))
         fig.add_hline(y=50, line_dash="dot", line_color=MUTED)
         fig.update_layout(height=280, yaxis_title="Index futures long %", legend=dict(orientation="h", y=1.1))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     st.caption("Contracts, not rupees. FII index futures long % below ~30% has often marked heavy bearish "
                "positioning (and sometimes a short-covering bounce); above ~60% is bullish. Calls net long and puts "
                "net short both lean bullish. Source: NSE participant-wise OI, published after market close.")
@@ -184,7 +184,7 @@ def _chain(token: str | None, table: pd.DataFrame) -> None:
     if spot:
         fig.add_vline(x=spot, line_color=AMBER, annotation_text="spot")
     fig.update_layout(barmode="group", height=340, legend=dict(orientation="h", y=1.12))
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
     show = chain.rename(columns={"strike": "Strike", "call_oi": "C OI", "call_chg_oi": "C ΔOI", "call_vol": "C Vol",
                                  "call_iv": "C IV", "call_ltp": "C LTP", "put_ltp": "P LTP", "put_iv": "P IV",
                                  "put_vol": "P Vol", "put_chg_oi": "P ΔOI", "put_oi": "P OI"})
@@ -195,7 +195,7 @@ def _chain(token: str | None, table: pd.DataFrame) -> None:
                  .map(color, subset=["C ΔOI", "P ΔOI"])
                  .apply(lambda r: ["background-color: rgba(10,132,255,0.12)" if spot and abs(r["Strike"] - spot) <=
                                    (chain["strike"].diff().median() or 1) / 2 else "" for _ in r], axis=1),
-                 use_container_width=True, hide_index=True, height=min(38 + 35 * len(show), 600))
+                 width="stretch", hide_index=True, height=min(38 + 35 * len(show), 600))
     st.caption(f"Source: {where}. PCR = put OI ÷ call OI (above 1 leans bullish, as writers sell puts they expect "
                "to expire). Max pain = the expiry price where option buyers collectively lose most. Straddle = ATM "
                "call + put, the move the market is pricing in by expiry. Contracts in Upstox OI are in shares on "
